@@ -2,12 +2,13 @@
   "background_color": "#ffffff",
   "dir": "ltr",
   "display": "standalone",
-  "name": "ginsien2221-coder.github",
+  "name": "아카시",
   "orientation": "any",
   "scope": "/",
   "short_name": "아카시",
   "start_url": "/",
   "theme_color": "#ffffff",
+  "id": "https://ginsien2221-coder.github.io/akashi-phone/",
   "display_override": [
     "standalone",
     "window-controls-overlay"
