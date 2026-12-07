@@ -3,7 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#000000">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>아카시 세이쥬로 폰 몰래 보기</title>
+    <link rel="manifest" href="manifest.json">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap');
@@ -12,6 +16,8 @@
             font-family: 'Noto Sans KR', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
             -webkit-tap-highlight-color: transparent;
             box-sizing: border-box;
+            word-break: keep-all;
+            overflow-wrap: break-word;
         }
 
         html, body {
@@ -1799,9 +1805,9 @@
                 if (msg.sender === 'me') {
                     wrapper.className = 'flex flex-col items-end';
                     wrapper.innerHTML = `
-                        <div class="flex items-end gap-1.5 max-w-[82%]">
+                        <div class="flex items-end gap-1.5 max-w-[90%]">
                             <span class="text-[12px] text-[#7c7f87] shrink-0 mb-0.5">${escapeHtml(msg.time)}</span>
-                            <div class="px-3.5 py-2.5 rounded-[18px] bg-[#7859ff] text-white text-[15.5px] leading-[1.5] shadow">
+                            <div class="px-4 py-2.5 rounded-[14px] bg-[#7859ff] text-white text-[15.5px] leading-[1.5] shadow">
                                 ${escapeHtml(msg.text)}
                             </div>
                         </div>
@@ -1809,8 +1815,8 @@
                 } else {
                     wrapper.className = 'flex flex-col items-start';
                     wrapper.innerHTML = `
-                        <div class="flex items-end gap-1.5 max-w-[84%]">
-                            <div class="px-3.5 py-2.5 rounded-[18px] bg-[#2a2b30] text-[#eceef2] text-[15.5px] leading-[1.5]">
+                        <div class="flex items-end gap-1.5 max-w-[92%]">
+                            <div class="px-4 py-2.5 rounded-[14px] bg-[#2a2b30] text-[#eceef2] text-[15.5px] leading-[1.5]">
                                 ${escapeHtml(msg.text)}
                             </div>
                             <span class="text-[12px] text-[#7c7f87] shrink-0 mb-0.5">${escapeHtml(msg.time)}</span>
