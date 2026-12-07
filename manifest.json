@@ -1,0 +1,15 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "ginsien2221-coder.github",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "아카시",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "display_override": [
+    "standalone",
+    "window-controls-overlay"
+  ]
+}
