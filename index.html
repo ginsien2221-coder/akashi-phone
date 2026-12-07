@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
     <meta name="theme-color" content="#000000">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -2298,6 +2301,31 @@
                 })[m];
             });
         }
+
+        /**
+         * 앱(PWA/WebAPK) 실행 시 이전 버전의 캐시와 구버전 Service Worker가 남아
+         * 수정 사항이 반영되지 않는 현상을 방지하고 최신 HTML을 즉시 불러오도록 정리합니다.
+         */
+        (function clearStaleAppCaches() {
+            try {
+                if ('serviceWorker' in navigator) {
+                    navigator.serviceWorker.getRegistrations().then(function(registrations) {
+                        registrations.forEach(function(reg) {
+                            reg.update().catch(function() {});
+                        });
+                    }).catch(function() {});
+                }
+                if ('caches' in window) {
+                    caches.keys().then(function(cacheNames) {
+                        cacheNames.forEach(function(name) {
+                            caches.delete(name);
+                        });
+                    }).catch(function() {});
+                }
+            } catch (err) {
+                console.warn('캐시 정리 중 경고:', err);
+            }
+        })();
 
         syncDockBadges();
     </script>
