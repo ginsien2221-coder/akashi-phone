@@ -926,7 +926,7 @@
                     <div class="px-4 py-3.5 flex items-center justify-between gap-3">
                         <span class="text-[16px] font-medium text-white">배터리</span>
                         <div class="flex items-center gap-2 text-[14.5px] text-[#8e9096]">
-                            <span>75%</span>
+                            <span>88%</span>
                             <div class="w-6 h-3.5 rounded-[3.5px] border border-[#9ea0a6] p-[1.5px] flex items-center relative">
                                 <div class="w-[88%] h-full bg-[#d4d6dc] rounded-[1.5px]"></div>
                             </div>
@@ -1142,6 +1142,30 @@
         const walletTransactionsData = [
             {
                 id: 'tx-1',
+                merchant: '미야코 스포츠용품점',
+                amount: '-¥1,280',
+                category: '스포츠',
+                date: '5월 20일',
+                memo: '전술 보드 및 테이핑 용품'
+            },
+            {
+                id: 'tx-1',
+                merchant: '테이코 매점',
+                amount: '-¥180',
+                category: '식음료',
+                date: '5월 20일',
+                memo: '녹차 음료 1병'
+            },
+            {
+                id: 'tx-1',
+                merchant: '테이코 학생식당',
+                amount: '-¥550',
+                category: '식음료',
+                date: '5월 20일',
+                memo: '정식 B세트'
+            },
+            {
+                id: 'tx-1',
                 merchant: '로손 도쿄역점',
                 amount: '-¥780',
                 category: '식음료',
@@ -1212,9 +1236,11 @@
         ];
 
         const callHistoryData = [
-             { id: 'call-1', name: '키세', label: '수신 | 30:29', time: '오전 12:04', type: 'incoming', isMissed: false, badgeUnread: false },
-             { id: 'call-2', name: '미도리마', label: '부재중', time: '오전 12:01', type: 'missed', isMissed: true, badgeUnread: true },
-             { id: 'call-3', name: '쿠로코', label: '부재중', time: '5월 19일', type: 'missed', isMissed: true, badgeUnread: true },
+             { id: 'call-1', name: '무라사키바라', label: '발신 | 2:16', time: '5월 20일', type: 'outgoing', isMissed: false, badgeUnread: false },
+             { id: 'call-1', name: '모모이', label: '발신 | 4:20', time: '5월 20일', type: 'outgoing', isMissed: false, badgeUnread: false },
+             { id: 'call-1', name: '키세', label: '수신 | 30:29', time: '5월 20일', type: 'incoming', isMissed: false, badgeUnread: false },
+             { id: 'call-2', name: '미도리마', label: '부재중', time: '오전 5월 20일', type: 'missed', isMissed: true, badgeUnread: false },
+             { id: 'call-3', name: '쿠로코', label: '부재중', time: '5월 19일', type: 'missed', isMissed: true, badgeUnread: false },
             { id: 'call-4', name: '키세', label: '발신 | 1:50:24', time: '5월 19일', type: 'outgoing', isMissed: false, badgeUnread: false },
             { id: 'call-5', name: '키세', label: '수신 | 57:30', time: '5월 18일', type: 'incoming', isMissed: false, badgeUnread: false },
             { id: 'call-6', name: '아오미네', label: '발신 | 1:35', time: '5월 17일', type: 'outgoing', isMissed: false, badgeUnread: false },
@@ -1232,15 +1258,39 @@
 
         const browserHistoryData = [
             {
+                title: '경시청 안전확보 대책',
+                domain: 'keishicho.metro.tokyo.lg.jp',
+                time: '오전 12:34',
+                iconType: 'globe'
+            },
+            {
+                title: '스토킹 피해 신고 절차 및 공인 보호 조치',
+                domain: '검색',
+                time: '오전 12:26',
+                iconType: 'search'
+            },
+            {
+                title: '일본 장기 연맹 공식 랭킹 및 기보 해설',
+                domain: 'shogi.or.jp',
+                time: '5월 20일',
+                iconType: 'globe'
+            },
+            {
+                title: '월간 농구 저널 - 전중 대회 특집 기사',
+                domain: 'monthly-basketball.jp',
+                time: '5월 20일',
+                iconType: 'globe'
+            },
+            {
                 title: '기상청 주간 날씨 예보 - 도쿄도',
                 domain: 'jma.go.jp',
-                time: '오전 1:45',
+                time: '5월 20일',
                 iconType: 'globe'
             },
             {
                 title: '전중 대회 일정표',
                 domain: '검색',
-                time: '오전 1:30',
+                time: '5월 20일',
                 iconType: 'search'
             },
             {
@@ -1283,12 +1333,35 @@
 
         const chatData = [
             {
+                id: 'aomine',
+                name: '아오미네',
+                initial: '아',
+                time: '오전 1:27',
+                unread: false,
+                preview: '신경 쓰지 마.',
+                messages: [
+                    { sender: 'me', text: '뭐 하는 거야.', time: '오후 5:20', date: '5월 16일', isUnreadMarker: false },
+                    { sender: 'me', text: '전화 받아.', time: '오후 5:23', isUnreadMarker: false },
+                    { sender: 'me', text: '오늘 부활동은 빠지지 말고 꼭 나오라고 했을 텐데.', time: '오후 5:23', isUnreadMarker: false },
+                    { sender: 'me', text: '전화 받으라고 했어.', time: '오후 5:35', isUnreadMarker: false },
+                    { sender: 'me', text: '아오미네.', time: '오후 7:44', date: '5월 17일', isUnreadMarker: false },
+                    { sender: 'me', text: '지금 나랑 어디 한 번 해보자는 건가?', time: '오후 7:47', isUnreadMarker: false },
+                    { sender: 'them', text: '받으면 되잖아, 받으면.', time: '오후 8:52', isUnreadMarker: false },
+                    { sender: 'me', text: '내일도 안 나오면 퇴부시킬 테니 그렇게 알아.', time: '오후 10:21', date: '5월 19일', isUnreadMarker: false },
+                    { sender: 'them', text: '아 알겠다고.', time: '오후 10:58', isUnreadMarker: false },
+                    { sender: 'me', text: '아오미네.', time: '오전 1:09', date: '5월 21일', isUnreadMarker: false },
+                    { sender: 'me', text: '잠시', time: '오전 1:11', isUnreadMarker: false },
+                    { sender: 'me', text: '아니, 아니야.', time: '오전 1:24', isUnreadMarker: false },
+                    { sender: 'me', text: '신경 쓰지 마.', time: '오전 1:27', isUnreadMarker: false }
+                ]
+            },
+            {
                 id: 'midorima',
                 name: '미도리마',
                 initial: '미',
-                time: '오전 1:37',
-                unread: true,
-                preview: '아카시, 전화 좀 제대로 받으라는 거다. 키...',
+                time: '오전 1:01',
+                unread: false,
+                preview: '장기말은 장기부에서 빌려가겠다는 것이...',
                 messages: [
                     { sender: 'them', text: '그런 인사를 다하지 않는 녀석 따위 아무래도 좋다는 것이야.', time: '오후 1:45', date: '5월 19일', isUnreadMarker: false },
                     { sender: 'them', text: '아카시 네가 굳이 힘을 빼겠다면 말리지는 않겠다만.', time: '오후 1:46', isUnreadMarker: false },
@@ -1299,16 +1372,21 @@
                     { sender: 'them', text: '그것도 그렇지만 아오미네를 대하는 태도에 미묘하게 날이 서 있다는 걸 지적하고 있는 거다. 무슨 심경의 변화가 있었는지는 모르겠지만 부주장인 나도 눈치채고 있는 걸 주장인 네가 모른다고 하지는 않겠지.', time: '오후 2:01', isUnreadMarker: false },
                     { sender: 'me', text: '...알겠어, 참고하지.', time: '오후 2:02', isUnreadMarker: false },
                     { sender: 'them', text: '그럼 이만. 오늘 사수자리의 운세도 하위권이니 럭키 아이템을 잊지 말라는 거야. 오늘 사수자리의 럭키 아이템은 하드커버 인문학 서적이다.', time: '오후 2:05', isUnreadMarker: false },
-                    { sender: 'them', text: '아카시, 전화 좀 제대로 받으라는 거다. 키세 전화는 놓치지 않으면서 내 전화는 도무지 받지를 않는군. 양심이 있으면 메일이라도 남기라는 것이야.', time: '오전 1:37', date: '5월 20일', isUnreadMarker: true }
+                    { sender: 'them', text: '아카시, 전화 좀 제대로 받으라는 거다. 키세 전화는 놓치지 않으면서 내 전화는 도무지 받지를 않는군. 양심이 있으면 메일이라도 남기라는 것이야.', time: '오전 1:37', date: '5월 20일', isUnreadMarker: false },
+                    { sender: 'me', text: '미도리마, 내일 부일지 작성 후에 장기 대국을 부탁해도 될까.', time: '오전 12:50', date: '5월 21일', isUnreadMarker: false },
+                    { sender: 'me', text: '생각을 정리하고 싶어서.', time: '오전 12:51', isUnreadMarker: false },
+                    { sender: 'them', text: '왜 매번 나를 붙잡고 이러는 거냐.', time: '오전 12:56', isUnreadMarker: false },
+                    { sender: 'them', text: '뭐 너와의 대국은 나쁘지 않지만.', time: '오전 12:58', isUnreadMarker: false },
+                    { sender: 'them', text: '장기말은 장기부에서 빌려가겠다는 것이다.', time: '오전 1:01', isUnreadMarker: false }
                 ]
             },
             {
                 id: 'kise',
                 name: '키세',
                 initial: '키',
-                time: '오전 12:03',
+                time: '오전 12:48',
                 unread: false,
-                preview: '잠이 안 옴다 ⦕(>ロ<)⦖ 아카싯치 혹시 바...',
+                preview: '그래.',
                 messages: [
                     { sender: 'me', text: '잘 자 키세.', time: '오후 10:20', date: '5월 18일', isUnreadMarker: false },
                     { sender: 'me', text: '아까도 말했지만 무리해서 오버워크하지 않도록 주의해.', time: '오후 10:20', isUnreadMarker: false },
@@ -1325,26 +1403,52 @@
                     { sender: 'me', text: '그보다 키세. 오늘 미도리마와 잠시 이야기했는데.', time: '오후 11:45', isUnreadMarker: false },
                     { sender: 'me', text: '...아니, 아무것도 아니야.', time: '오후 11:59', isUnreadMarker: false },
                     { sender: 'me', text: '벌써 시간이 이렇게 됐군. 늦었으니 어서 자도록 해.', time: '오전 12:01', date: '5월 20일', isUnreadMarker: false },
-                    { sender: 'them', text: '잠이 안 옴다 ⦕(>ロ<)⦖ 아카싯치 혹시 바빠요? 지금 통화하지 않겠슴까? 내가 걸게요!', time: '오전 12:03', isUnreadMarker: false }
+                    { sender: 'them', text: '잠이 안 옴다 ⦕(>ロ<)⦖ 아카싯치 혹시 바빠요? 지금 통화하지 않겠슴까? 내가 걸게요!', time: '오전 12:03', isUnreadMarker: false },
+                    { sender: 'me', text: '어제 매니저와 통화하는 걸 들었는데 무슨 일이 있는 건가?', time: '오전 12:05', date: '5월 21일', isUnreadMarker: false },
+                    { sender: 'them', text: '아아, 그게요. 또 사생 같은 게 붙은 모양이라서.', time: '오전 12:08', isUnreadMarker: false },
+                    { sender: 'them', text: '소속사 쪽에서 주의 차원에서 연락 준 검다.', time: '오전 12:09', isUnreadMarker: false },
+                    { sender: 'me', text: '주의 차원?', time: '오전 12:13', isUnreadMarker: false },
+                    { sender: 'me', text: '사생이라고 하지만 결국 스토커 아닌가.', time: '오전 12:14', isUnreadMarker: false },
+                    { sender: 'me', text: '그렇게 쉽게 넘어가도 되는 거야?', time: '오전 12:16', isUnreadMarker: false },
+                    { sender: 'them', text: '괜찮슴다, 별로 피해가 심한 것도 아니고.', time: '오전 12:19', isUnreadMarker: false },
+                    { sender: 'them', text: '그냥 촬영 스케줄 같은 걸 알아내는 정도라고 하니까요.', time: '오전 12:21', isUnreadMarker: false },
+                    { sender: 'me', text: '충분히 문제잖아.', time: '오전 12:24', isUnreadMarker: false },
+                    { sender: 'them', text: '뭐 확실히 신경이 아예 안 쓰이는 건 아니지만...', time: '오전 12:28', isUnreadMarker: false },
+                    { sender: 'them', text: '그래도 이 정도면 사생팬들 축에서 가벼운 편임다!', time: '오전 12:30', isUnreadMarker: false },
+                    { sender: 'them', text: '괜찮으니 신경 쓰지 않아도 돼요 (ﾉ)`▿´(ヾ)', time: '오전 12:31', isUnreadMarker: false },
+                    { sender: 'me', text: '키세가 괜찮다면 일단 그런 걸로 해두겠다만...', time: '오전 12:35', isUnreadMarker: false },
+                    { sender: 'me', text: '그래도 주의는 하도록 해.', time: '오전 12:36', isUnreadMarker: false },
+                    { sender: 'me', text: '내일 아침 연습 늦지 말고.', time: '오전 12:36', isUnreadMarker: false },
+                    { sender: 'them', text: '｡° °｡ﾟ(ﾟ`ᯅ´ ﾟ)ﾟﾆｰ', time: '오전 12:37', isUnreadMarker: false },
+                    { sender: 'them', text: '주장 모드 아카싯치는 싫슴다!', time: '오전 12:39', isUnreadMarker: false },
+                    { sender: 'me', text: '울어도 소용없어.', time: '오전 12:41', isUnreadMarker: false },
+                    { sender: 'me', text: '어서 자. 피곤하겠다.', time: '오전 12:43', isUnreadMarker: false },
+                    { sender: 'them', text: '엄격하긴.', time: '오전 12:45', isUnreadMarker: false },
+                    { sender: 'them', text: '내일 체육관에서 봐요!ヾ(*ゝω・*)ﾉ', time: '오전 12:45', isUnreadMarker: false },
+                    { sender: 'me', text: '그래.', time: '오전 12:48', isUnreadMarker: false }
                 ]
             },
             {
-                id: 'aomine',
-                name: '아오미네',
-                initial: '아',
-                time: '5월 19일',
-                unread: true,
-                preview: '아 알겠다고.',
+                id: 'momoi',
+                name: '모모이',
+                initial: '모',
+                time: '5월 20일',
+                unread: false,
+                preview: '앞으로 대회 준비로 바빠지겠지만 같이...',
                 messages: [
-                    { sender: 'me', text: '뭐 하는 거야.', time: '오후 5:20', date: '5월 17일', isUnreadMarker: false },
-                    { sender: 'me', text: '전화 받아.', time: '오후 5:23', isUnreadMarker: false },
-                    { sender: 'me', text: '오늘 부활동은 빠지지 말고 꼭 나오라고 했을 텐데.', time: '오후 5:23', isUnreadMarker: false },
-                    { sender: 'me', text: '전화 받으라고 했어.', time: '오후 5:35', isUnreadMarker: false },
-                    { sender: 'me', text: '아오미네.', time: '오후 7:44', date: '5월 18일', isUnreadMarker: false },
-                    { sender: 'me', text: '지금 나랑 어디 한 번 해보자는 건가?', time: '오후 7:47', isUnreadMarker: false },
-                    { sender: 'them', text: '받으면 되잖아, 받으면.', time: '오후 8:52', isUnreadMarker: false },
-                    { sender: 'me', text: '내일도 안 나오면 퇴부시킬 테니 그렇게 알아.', time: '오후 10:21', date: '5월 19일', isUnreadMarker: false },
-                    { sender: 'them', text: '아 알겠다고.', time: '오후 10:58', isUnreadMarker: true }
+                    { sender: 'them', text: '정말, 다이쨩도 뭇군도 아카시군 말은 들어서 다행이라니까.', time: '오후 7:49', date: '5월 20일', isUnreadMarker: false },
+                    { sender: 'them', text: '특히 다이쨩은 그동안 연습 빠지고 집에 있는 걸 끌어내느라 얼마나 고생했는지! 정말 골치 아파.', time: '오후 7:52', isUnreadMarker: false },
+                    { sender: 'me', text: '모모이가 고생이 많군.', time: '오후 8:00', isUnreadMarker: false },
+                    { sender: 'me', text: '항상 고맙게 생각하고 있어.', time: '오후 8:03', isUnreadMarker: false },
+                    { sender: 'me', text: '아오미네도 시합에서는 제 몫을 해낼 테니 그 부분은 걱정하지 않는다만...', time: '오후 8:05', isUnreadMarker: false },
+                    { sender: 'me', text: '무라사키바라는 우선 이야기를 하면 들으니 다행이야.', time: '오후 8:06', isUnreadMarker: false },
+                    { sender: 'them', text: '진짜 둘 다 못 말려.', time: '오후 8:10', isUnreadMarker: false },
+                    { sender: 'them', text: '미도링도 예전 같지 않고... 키쨩도 최근에 좀 피곤해 보이고.', time: '오후 8:12', isUnreadMarker: false },
+                    { sender: 'them', text: '테츠군은 무슨 생각 하는 걸까. 말해주면 좋을 텐데.', time: '오후 8:14', isUnreadMarker: false },
+                    { sender: 'me', text: '쿠로코는 그런 부분에서는 과묵한 타입이니까.', time: '오후 8:19', isUnreadMarker: false },
+                    { sender: 'me', text: '본인이 말을 아낀다면 무리하게 캐묻지 않는 편이 나을 수도 있어. 내가 상황을 지켜볼 테니 걱정하지 마.', time: '오후 8:22', isUnreadMarker: false },
+                    { sender: 'them', text: '응, 고마워 아카시군.', time: '오후 8:24', isUnreadMarker: false },
+                    { sender: 'them', text: '앞으로 대회 준비로 바빠지겠지만 같이 힘내보자!', time: '오후 8:25', isUnreadMarker: false }
                 ]
             },
             {
@@ -1379,6 +1483,14 @@
         ];
 
         const notesData = [
+            {
+                id: 'note-3',
+                title: '전중 대회 준비 계획 메모',
+                preview: '- 여름방학 합숙 후보지 검토 (현재 시즈오카...',
+                time: '5월 20일',
+                fullTimestamp: '5월 20일 오후 10:26',
+                body: '- 여름방학 합숙 후보지 검토 (현재 시즈오카, 오키나와현 후보군)\n- 1군 레귤러와 모모이 전원 스케줄 파악\n- 신칸센 예매 시 여유 시간 최소 30분 이상 확보할 것'
+            },
             {
                 id: 'note-4',
                 title: '...',
