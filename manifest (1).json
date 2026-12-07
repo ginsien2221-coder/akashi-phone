@@ -1,0 +1,11 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "https://ginsien2221-coder.github.io/akashi-phone/",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "https://ginsien2221-coder.github.io/akashi-phone/",
+  "start_url": "/",
+  "theme_color": "#000000"
+}
