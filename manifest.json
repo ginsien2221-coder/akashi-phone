@@ -11,7 +11,7 @@
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "/akashi-phone/icon.png",
+      "src": "/akashi-phone/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
