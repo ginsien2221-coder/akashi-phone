@@ -995,6 +995,12 @@
         const KOREA_WEEKDAYS = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
         const MS_PER_DAY = 24 * 60 * 60 * 1000;
 
+        // 현실 기준 시작일 (2026년 12월 7일 = 가상 2023년 5월 20일 월요일)
+        // 이 날짜를 기준으로 현실 자정이 지날 때마다 페이지를 새로 열어도 날짜가 누적되어 넘어갑니다.
+        const REAL_ANCHOR_YEAR = 2026;
+        const REAL_ANCHOR_MONTH_INDEX = 11; // 12월 (0-indexed: 11)
+        const REAL_ANCHOR_DAY = 7;
+
         /**
          * 주어진 현실 시각의 자정(00:00:00.000) 타임스탬프를 반환합니다.
          */
@@ -1007,8 +1013,13 @@
             ).getTime();
         }
 
-        // 페이지 로드 시점의 현실 자정 기준점 (자정이 지날 때마다 경과 일수가 +1씩 증가)
-        const initialRealMidnightMs = getRealMidnightMs(new Date());
+        // 현실 기준 시작일의 자정 기준점 (페이지 새로고침 여부와 무관하게 고정됨)
+        const initialRealMidnightMs = new Date(
+            REAL_ANCHOR_YEAR,
+            REAL_ANCHOR_MONTH_INDEX,
+            REAL_ANCHOR_DAY,
+            0, 0, 0, 0
+        ).getTime();
 
         /**
          * 실제 현실 시간(시·분·초) 기준으로 자정이 넘어간 횟수(가상 경과 일수)를 계산합니다.
@@ -1814,7 +1825,7 @@
                 if (msg.sender === 'me') {
                     wrapper.className = 'flex flex-col items-end';
                     wrapper.innerHTML = `
-                        <div class="flex items-end gap-1.5 max-w-[90%]">
+                        <div class="flex items-end gap-1.5 max-w-[92%]">
                             <span class="text-[11px] text-[#7c7f87] shrink-0 mb-0.5">${escapeHtml(msg.time)}</span>
                             <div class="px-3 py-2 rounded-[14px] bg-[#7859ff] text-white text-[14.5px] leading-[1.5] shadow">
                                 ${escapeHtml(msg.text)}
