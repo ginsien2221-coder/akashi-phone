@@ -3,9 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-    <meta http-equiv="Pragma" content="no-cache">
-    <meta http-equiv="Expires" content="0">
     <meta name="theme-color" content="#000000">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -21,16 +18,6 @@
             box-sizing: border-box;
             word-break: keep-all;
             overflow-wrap: break-word;
-        }
-
-        /* 최상위 루트 글자 크기 약 1pt(≈1.33px) 축소 (16px * 91.67% ≈ 14.67px) */
-        html {
-            font-size: 91.67%;
-        }
-
-        /* 고정 px 텍스트 클래스가 루트 글자 크기 비율(91.67%)에 맞춰 자연스럽게 축소되도록 보정 */
-        [class*="text-["] {
-            font-size: calc(var(--tw-text-size, 1rem) * 0.9167);
         }
 
         html, body {
@@ -208,15 +195,15 @@
              ========================================== -->
         <section id="lock-screen" class="relative z-20 flex-1 flex flex-col justify-between items-center px-6 pt-3 pb-4 screen-enter cursor-grab active:cursor-grabbing touch-none">
             <div class="text-center mt-1 select-none pointer-events-none">
-                <div id="lock-date" class="text-[18px] font-medium text-white/95 tracking-tight drop-shadow">5월 20일</div>
-                <div id="lock-clock" class="text-[64px] leading-[1.05] font-normal tracking-tight text-white drop-shadow mt-0.5 tabular-nums">6:52</div>
+                <div id="lock-date" class="text-[16.67px] font-medium text-white/95 tracking-tight drop-shadow">5월 20일</div>
+                <div id="lock-clock" class="text-[62.67px] leading-[1.05] font-normal tracking-tight text-white drop-shadow mt-0.5 tabular-nums">6:52</div>
             </div>
 
             <div id="swipe-prompt" onclick="unlockDevice()" class="flex flex-col items-center mb-10 select-none transition-transform duration-150">
                 <svg class="w-4 h-4 text-white/90 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 15l7-7 7 7"/>
                 </svg>
-                <span class="text-[16.5px] font-normal text-white/95 tracking-tight drop-shadow">위로 밀어서 열기</span>
+                <span class="text-[15.17px] font-normal text-white/95 tracking-tight drop-shadow">위로 밀어서 열기</span>
             </div>
         </section>
 
@@ -238,8 +225,8 @@
 
             <div class="relative z-10 w-full max-w-[460px] mx-auto">
                 <div class="text-center mt-2 mb-7 select-none">
-                    <div id="home-clock" class="text-[34px] leading-tight font-medium text-white tracking-tight drop-shadow">오후 6:52</div>
-                    <div id="home-date" class="text-[15.5px] font-normal text-white/90 tracking-tight drop-shadow mt-0.5">5월 20일 월요일</div>
+                    <div id="home-clock" class="text-[32.67px] leading-tight font-medium text-white tracking-tight drop-shadow">오후 6:52</div>
+                    <div id="home-date" class="text-[14.17px] font-normal text-white/90 tracking-tight drop-shadow mt-0.5">5월 20일 월요일</div>
                 </div>
 
                 <!-- 1행: 캘린더, 메모, 지갑, 날씨 -->
@@ -302,7 +289,7 @@
                                 <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="1"/>
                             </svg>
                         </div>
-                        <span class="text-[13.5px] text-white font-medium drop-shadow">캘린더</span>
+                        <span class="text-[12.17px] text-white font-medium drop-shadow">캘린더</span>
                     </button>
 
                     <button onclick="openApp('notes')" class="app-icon-btn flex flex-col items-center gap-1.5 group">
@@ -333,7 +320,7 @@
                                 <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1"/>
                             </svg>
                         </div>
-                        <span class="text-[13.5px] text-white font-medium drop-shadow">메모</span>
+                        <span class="text-[12.17px] text-white font-medium drop-shadow">메모</span>
                     </button>
 
                     <button onclick="openApp('wallet')" class="app-icon-btn flex flex-col items-center gap-1.5 group">
@@ -373,7 +360,7 @@
                                 <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
                             </svg>
                         </div>
-                        <span class="text-[13.5px] text-white font-medium drop-shadow">지갑</span>
+                        <span class="text-[12.17px] text-white font-medium drop-shadow">지갑</span>
                     </button>
 
                     <button onclick="openApp('weather')" class="app-icon-btn flex flex-col items-center gap-1.5 group">
@@ -419,7 +406,7 @@
                                 <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="rgba(255,255,255,0.52)" stroke-width="1"/>
                             </svg>
                         </div>
-                        <span class="text-[13.5px] text-white font-medium drop-shadow">날씨</span>
+                        <span class="text-[12.17px] text-white font-medium drop-shadow">날씨</span>
                     </button>
                 </div>
 
@@ -448,7 +435,7 @@
                                 <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="rgba(255,255,255,0.46)" stroke-width="1"/>
                             </svg>
                         </div>
-                        <span class="text-[13.5px] text-white font-medium drop-shadow">설정</span>
+                        <span class="text-[12.17px] text-white font-medium drop-shadow">설정</span>
                     </button>
                 </div>
             </div>
@@ -476,7 +463,7 @@
                                 <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
                             </svg>
                         </div>
-                        <span id="phone-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#ef3b2d] text-white text-[12px] font-bold flex items-center justify-center shadow border-2 border-[#7b7e84]">0</span>
+                        <span id="phone-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#ef3b2d] text-white text-[10.67px] font-bold flex items-center justify-center shadow border-2 border-[#7b7e84]">0</span>
                     </button>
 
                     <button onclick="openApp('messages')" class="app-icon-btn relative flex items-center justify-center">
@@ -506,7 +493,7 @@
                                 <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="rgba(255,255,255,0.42)" stroke-width="1"/>
                             </svg>
                         </div>
-                        <span id="messages-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#ef3b2d] text-white text-[12px] font-bold flex items-center justify-center shadow border-2 border-[#7b7e84]">0</span>
+                        <span id="messages-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#ef3b2d] text-white text-[10.67px] font-bold flex items-center justify-center shadow border-2 border-[#7b7e84]">0</span>
                     </button>
 
                     <button onclick="openApp('browser')" class="app-icon-btn relative flex items-center justify-center">
@@ -558,8 +545,8 @@
                 </div>
 
                 <div class="px-5 pb-3">
-                    <h2 class="text-[32px] font-bold tracking-tight text-white leading-tight">메시지</h2>
-                    <p id="msg-unread-summary" class="text-[15px] text-[#9ea0a6] mt-0.5">안 읽음 0</p>
+                    <h2 class="text-[30.67px] font-bold tracking-tight text-white leading-tight">메시지</h2>
+                    <p id="msg-unread-summary" class="text-[13.67px] text-[#9ea0a6] mt-0.5">안 읽음 0</p>
                 </div>
 
                 <div id="chat-list-container" class="flex-1 overflow-y-auto no-scrollbar px-3 pb-6 space-y-1"></div>
@@ -572,7 +559,7 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
                         </svg>
                     </button>
-                    <div id="chat-header-name" class="text-[18px] font-semibold text-white tracking-tight">대화 상대</div>
+                    <div id="chat-header-name" class="text-[16.67px] font-semibold text-white tracking-tight">대화 상대</div>
                     <button type="button" class="p-1.5 -mr-1.5 rounded-full hover:bg-white/10 transition text-white/90" title="메뉴">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                             <circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/>
@@ -589,7 +576,7 @@
                         </svg>
                     </button>
                     <div class="flex-1 h-10 rounded-full bg-[#242529] px-4 flex items-center justify-between gap-2">
-                        <span class="text-[15.5px] text-[#7c7f87] select-none">메시지</span>
+                        <span class="text-[14.17px] text-[#7c7f87] select-none">메시지</span>
                         <span class="w-6 h-6 rounded-full bg-[#7c5cff] text-white flex items-center justify-center">
                             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
@@ -627,7 +614,7 @@
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M15 19l-7-7 7-7"/>
                         </svg>
-                        <span class="text-[17px] font-medium">메모</span>
+                        <span class="text-[15.67px] font-medium">메모</span>
                     </button>
                     <button type="button" class="p-1.5 -mr-1.5 rounded-full hover:bg-white/10 transition text-white/90" title="메뉴">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -636,11 +623,11 @@
                     </button>
                 </div>
 
-                <div id="note-detail-timestamp" class="text-center text-[14px] text-[#8d9098] mt-1 mb-4">5월 18일 오전 10:15</div>
+                <div id="note-detail-timestamp" class="text-center text-[12.67px] text-[#8d9098] mt-1 mb-4">5월 18일 오전 10:15</div>
 
                 <div class="flex-1 overflow-y-auto no-scrollbar px-5 pb-6">
-                    <h3 id="note-detail-title" class="text-[24px] font-bold text-white tracking-tight mb-5"></h3>
-                    <div id="note-detail-body" class="text-[16.5px] leading-[1.7] text-[#e6e7eb] whitespace-pre-line"></div>
+                    <h3 id="note-detail-title" class="text-[22.67px] font-bold text-white tracking-tight mb-5"></h3>
+                    <div id="note-detail-body" class="text-[15.17px] leading-[1.7] text-[#e6e7eb] whitespace-pre-line"></div>
                 </div>
             </div>
         </section>
@@ -663,8 +650,8 @@
             </div>
 
             <div class="px-5 pb-3 bg-black">
-                <h2 class="text-[32px] font-bold tracking-tight text-white leading-tight">캘린더</h2>
-                <p id="cal-current-year-subtitle" class="text-[14.5px] text-[#9ea0a6] mt-0.5">2023년</p>
+                <h2 class="text-[30.67px] font-bold tracking-tight text-white leading-tight">캘린더</h2>
+                <p id="cal-current-year-subtitle" class="text-[13.17px] text-[#9ea0a6] mt-0.5">2023년</p>
             </div>
 
             <div class="flex-1 overflow-y-auto no-scrollbar px-3 pb-6 space-y-3">
@@ -676,7 +663,7 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
                             </svg>
                         </button>
-                        <span id="cal-current-month" class="text-[18.5px] font-bold text-white tracking-tight">5월</span>
+                        <span id="cal-current-month" class="text-[17.17px] font-bold text-white tracking-tight">5월</span>
                         <button type="button" id="cal-next-btn" onclick="shiftCalendarMonth(1)" disabled aria-disabled="true" class="p-1 rounded-full text-[#4a4d55] opacity-40 cursor-not-allowed pointer-events-none transition" title="다음 달">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
@@ -684,10 +671,10 @@
                         </button>
                     </div>
 
-                    <div class="grid grid-cols-7 gap-y-2 text-center text-[14px] text-[#8e9096] mb-2">
+                    <div class="grid grid-cols-7 gap-y-2 text-center text-[12.67px] text-[#8e9096] mb-2">
                         <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
                     </div>
-                    <div id="calendar-days-grid" class="grid grid-cols-7 gap-y-1.5 text-center text-[16px]"></div>
+                    <div id="calendar-days-grid" class="grid grid-cols-7 gap-y-1.5 text-center text-[14.67px]"></div>
                 </div>
 
                 <!-- 일정 리스트 카드 -->
@@ -711,22 +698,22 @@
             <div id="weather-sky-decor" class="pointer-events-none absolute inset-0 z-0 overflow-hidden"></div>
 
             <div class="relative z-10 flex-1 flex flex-col items-center pt-10 px-6 text-center select-none">
-                <div class="flex items-center gap-1 text-[15px] font-medium text-white/95 drop-shadow-sm">
+                <div class="flex items-center gap-1 text-[13.67px] font-medium text-white/95 drop-shadow-sm">
                     <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
                     </svg>
                     <span>현재 위치</span>
                 </div>
 
-                <h2 id="weather-location" class="text-[25px] font-normal text-white tracking-tight mt-0.5 drop-shadow-sm">도쿄 미나토구</h2>
+                <h2 id="weather-location" class="text-[23.67px] font-normal text-white tracking-tight mt-0.5 drop-shadow-sm">도쿄 미나토구</h2>
 
-                <div id="weather-temp" class="text-[82px] leading-[1.05] font-light text-white tracking-tight mt-3 drop-shadow">11°</div>
+                <div id="weather-temp" class="text-[80.67px] leading-[1.05] font-light text-white tracking-tight mt-3 drop-shadow">11°</div>
 
-                <div id="weather-condition" class="text-[19.5px] font-normal text-white/95 mt-1 drop-shadow-sm">맑음</div>
+                <div id="weather-condition" class="text-[18.17px] font-normal text-white/95 mt-1 drop-shadow-sm">맑음</div>
 
-                <div id="weather-date-line" class="text-[15.5px] font-normal text-white/90 mt-3 drop-shadow-sm">5월 19일 일요일</div>
+                <div id="weather-date-line" class="text-[14.17px] font-normal text-white/90 mt-3 drop-shadow-sm">5월 19일 일요일</div>
 
-                <div id="weather-updated-line" class="text-[14px] font-normal text-white/80 mt-0.5 drop-shadow-sm">오후 6:52 기준</div>
+                <div id="weather-updated-line" class="text-[12.67px] font-normal text-white/80 mt-0.5 drop-shadow-sm">오후 6:52 기준</div>
             </div>
         </section>
 
@@ -748,8 +735,8 @@
             </div>
 
             <div class="px-5 pb-3 bg-black">
-                <h2 class="text-[32px] font-bold tracking-tight text-white leading-tight">인터넷</h2>
-                <p class="text-[15px] text-[#9ea0a6] mt-0.5">최근 기록</p>
+                <h2 class="text-[30.67px] font-bold tracking-tight text-white leading-tight">인터넷</h2>
+                <p class="text-[13.67px] text-[#9ea0a6] mt-0.5">최근 기록</p>
             </div>
 
             <!-- 검색창 터치 비활성화 -->
@@ -759,7 +746,7 @@
                         <circle cx="11" cy="11" r="7" stroke-width="2"/>
                         <path stroke-linecap="round" stroke-width="2" d="M20 20l-3.5-3.5"/>
                     </svg>
-                    <span class="text-[15.5px]">검색</span>
+                    <span class="text-[14.17px]">검색</span>
                 </div>
             </div>
 
@@ -784,8 +771,8 @@
             </div>
 
             <div class="px-5 pb-3 bg-black">
-                <h2 class="text-[32px] font-bold tracking-tight text-white leading-tight">지갑</h2>
-                <p id="wallet-year-month" class="text-[15px] text-[#9b9da3] mt-0.5">2023년 5월</p>
+                <h2 class="text-[30.67px] font-bold tracking-tight text-white leading-tight">지갑</h2>
+                <p id="wallet-year-month" class="text-[13.67px] text-[#9b9da3] mt-0.5">2023년 5월</p>
             </div>
 
             <div class="flex-1 overflow-y-auto no-scrollbar px-4 pb-6 space-y-3">
@@ -796,8 +783,8 @@
                         </svg>
                     </div>
                     <div class="flex items-end justify-between">
-                        <span class="text-[18px] font-medium text-[#e4e6eb] tracking-tight">아카시 세이쥬로</span>
-                        <span class="text-[16px] text-[#9a9ca2] tracking-widest">•••• 4317</span>
+                        <span class="text-[16.67px] font-medium text-[#e4e6eb] tracking-tight">아카시 세이쥬로</span>
+                        <span class="text-[14.67px] text-[#9a9ca2] tracking-widest">•••• 4317</span>
                     </div>
                 </div>
 
@@ -819,18 +806,18 @@
             </div>
 
             <div class="px-5 pb-3 bg-black">
-                <h2 class="text-[32px] font-bold tracking-tight text-white leading-tight">설정</h2>
+                <h2 class="text-[30.67px] font-bold tracking-tight text-white leading-tight">설정</h2>
             </div>
 
             <div class="flex-1 overflow-y-auto no-scrollbar px-3 pb-6 space-y-3">
                 <!-- 프로필 카드 -->
                 <div class="rounded-[20px] bg-[#17181b] border border-white/[0.05] px-4 py-3.5 flex items-center gap-3.5">
-                    <div class="w-12 h-12 rounded-full bg-[#36373c] flex items-center justify-center text-[19px] font-medium text-[#b5b8c2] shrink-0 select-none">
+                    <div class="w-12 h-12 rounded-full bg-[#36373c] flex items-center justify-center text-[17.67px] font-medium text-[#b5b8c2] shrink-0 select-none">
                         아
                     </div>
                     <div class="min-w-0">
-                        <div class="text-[18px] font-semibold text-white leading-tight truncate">아카시 세이쥬로</div>
-                        <div class="text-[14.5px] text-[#8e9096] mt-0.5 truncate">프로필 및 설정</div>
+                        <div class="text-[16.67px] font-semibold text-white leading-tight truncate">아카시 세이쥬로</div>
+                        <div class="text-[13.17px] text-[#8e9096] mt-0.5 truncate">프로필 및 설정</div>
                     </div>
                 </div>
 
@@ -843,7 +830,7 @@
                                     <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
                                 </svg>
                             </div>
-                            <span class="text-[17px] font-medium text-white">에어플레인 모드</span>
+                            <span class="text-[15.67px] font-medium text-white">에어플레인 모드</span>
                         </div>
                         <button type="button" id="toggle-airplane" onclick="toggleSettingSwitch('airplane')" aria-pressed="false" class="w-12 h-7 rounded-full bg-[#45474e] p-0.5 transition-colors flex items-center justify-start shrink-0">
                             <span id="knob-airplane" class="w-6 h-6 rounded-full bg-white shadow transition-transform"></span>
@@ -860,7 +847,7 @@
                                     <circle cx="12" cy="20" r="1" fill="currentColor"/>
                                 </svg>
                             </div>
-                            <span class="text-[17px] font-medium text-white">Wi-Fi</span>
+                            <span class="text-[15.67px] font-medium text-white">Wi-Fi</span>
                         </div>
                         <button type="button" id="toggle-wifi" onclick="toggleSettingSwitch('wifi')" aria-pressed="false" class="w-12 h-7 rounded-full bg-[#45474e] p-0.5 transition-colors flex items-center justify-start shrink-0">
                             <span id="knob-wifi" class="w-6 h-6 rounded-full bg-white shadow transition-transform"></span>
@@ -874,9 +861,9 @@
                                     <polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5"/>
                                 </svg>
                             </div>
-                            <span class="text-[17px] font-medium text-white">Bluetooth</span>
+                            <span class="text-[15.67px] font-medium text-white">Bluetooth</span>
                         </div>
-                        <div class="flex items-center gap-1.5 text-[15.5px] text-[#8e9096]">
+                        <div class="flex items-center gap-1.5 text-[14.17px] text-[#8e9096]">
                             <span id="bluetooth-status-label">켬</span>
                             <svg class="w-4 h-4 text-[#6d7078]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
@@ -895,7 +882,7 @@
                                     <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
                                 </svg>
                             </div>
-                            <span class="text-[17px] font-medium text-white">알림</span>
+                            <span class="text-[15.67px] font-medium text-white">알림</span>
                         </div>
                         <svg class="w-4 h-4 text-[#6d7078]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
@@ -911,7 +898,7 @@
                                     <polyline points="21 15 16 10 5 21"/>
                                 </svg>
                             </div>
-                            <span class="text-[17px] font-medium text-white">배경화면</span>
+                            <span class="text-[15.67px] font-medium text-white">배경화면</span>
                         </div>
                         <svg class="w-4 h-4 text-[#6d7078]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
@@ -926,7 +913,7 @@
                                     <polyline points="9 12 11 14 15 10"/>
                                 </svg>
                             </div>
-                            <span class="text-[17px] font-medium text-white">개인정보 보호 및 보안</span>
+                            <span class="text-[15.67px] font-medium text-white">개인정보 보호 및 보안</span>
                         </div>
                         <svg class="w-4 h-4 text-[#6d7078]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
@@ -937,8 +924,8 @@
                 <!-- 배터리 · 날짜 · 시간 카드 -->
                 <div class="rounded-[20px] bg-[#17181b] border border-white/[0.05] divide-y divide-white/[0.06] overflow-hidden">
                     <div class="px-4 py-3.5 flex items-center justify-between gap-3">
-                        <span class="text-[17px] font-medium text-white">배터리</span>
-                        <div class="flex items-center gap-2 text-[15.5px] text-[#8e9096]">
+                        <span class="text-[15.67px] font-medium text-white">배터리</span>
+                        <div class="flex items-center gap-2 text-[14.17px] text-[#8e9096]">
                             <span>88%</span>
                             <div class="w-6 h-3.5 rounded-[3.5px] border border-[#9ea0a6] p-[1.5px] flex items-center relative">
                                 <div class="w-[88%] h-full bg-[#d4d6dc] rounded-[1.5px]"></div>
@@ -947,13 +934,13 @@
                     </div>
 
                     <div class="px-4 py-3.5 flex items-center justify-between gap-3">
-                        <span class="text-[17px] font-medium text-white">날짜</span>
-                        <span id="settings-date-value" class="text-[15.5px] text-[#8e9096]">5월 21일 월요일</span>
+                        <span class="text-[15.67px] font-medium text-white">날짜</span>
+                        <span id="settings-date-value" class="text-[14.17px] text-[#8e9096]">5월 21일 월요일</span>
                     </div>
 
                     <div class="px-4 py-3.5 flex items-center justify-between gap-3">
-                        <span class="text-[17px] font-medium text-white">시간</span>
-                        <span id="settings-time-value" class="text-[13.5px] text-[#8e9096]">오후 6:52</span>
+                        <span class="text-[15.67px] font-medium text-white">시간</span>
+                        <span id="settings-time-value" class="text-[12.17px] text-[#8e9096]">오후 6:52</span>
                     </div>
                 </div>
             </div>
@@ -977,8 +964,8 @@
             </div>
 
             <div class="px-5 pb-3 bg-black">
-                <h2 class="text-[32px] font-bold tracking-tight text-white leading-tight">전화</h2>
-                <p class="text-[15px] text-[#9ea0a6] mt-0.5">최근 통화</p>
+                <h2 class="text-[30.67px] font-bold tracking-tight text-white leading-tight">전화</h2>
+                <p class="text-[13.67px] text-[#9ea0a6] mt-0.5">최근 통화</p>
             </div>
 
             <div class="flex-1 overflow-y-auto no-scrollbar px-3 pb-6">
@@ -1210,7 +1197,7 @@
                 title: '키세와 오후 약속',
                 meta: '5월 26일 | 오후 3:00 - 오후 9:00',
                 location: '롯폰기 모리 정원'
-            }
+            },
         ];
 
         const callHistoryData = [
@@ -1512,11 +1499,11 @@
                     row.className = 'px-4 py-3.5';
                     row.innerHTML = `
                         <div class="flex items-baseline justify-between gap-2">
-                            <span class="text-[17px] font-semibold text-white">${escapeHtml(tx.merchant)}</span>
-                            <span class="text-[17px] font-semibold text-white tabular-nums">${escapeHtml(tx.amount)}</span>
+                            <span class="text-[15.67px] font-semibold text-white">${escapeHtml(tx.merchant)}</span>
+                            <span class="text-[15.67px] font-semibold text-white tabular-nums">${escapeHtml(tx.amount)}</span>
                         </div>
-                        <div class="text-[14px] text-[#8e9096] mt-0.5">${escapeHtml(tx.category)} &nbsp;|&nbsp; ${escapeHtml(tx.date)}</div>
-                        <div class="flex items-center gap-1.5 text-[14px] text-[#a1a3aa] mt-1">
+                        <div class="text-[12.67px] text-[#8e9096] mt-0.5">${escapeHtml(tx.category)} &nbsp;|&nbsp; ${escapeHtml(tx.date)}</div>
+                        <div class="flex items-center gap-1.5 text-[12.67px] text-[#a1a3aa] mt-1">
                             <svg class="w-3.5 h-3.5 text-[#8e9096] shrink-0" viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1.003 1.003 0 0 0 0-1.42l-2.34-2.34a1.003 1.003 0 0 0-1.42 0l-1.83 1.83 3.75 3.75 1.84-1.82z"/>
                             </svg>
@@ -1756,18 +1743,18 @@
                 row.innerHTML = `
                     <div class="flex items-center gap-3.5 min-w-0">
                         <div class="relative w-12 h-12 shrink-0">
-                            <div class="w-12 h-12 rounded-full bg-[#2c2d32] flex items-center justify-center text-[19px] font-medium text-[#d8dae0] select-none">
+                            <div class="w-12 h-12 rounded-full bg-[#2c2d32] flex items-center justify-center text-[17.67px] font-medium text-[#d8dae0] select-none">
                                 ${escapeHtml(chat.initial)}
                             </div>
                             ${chat.unread ? '<span class="w-3.5 h-3.5 rounded-full bg-[#7a5cff] border-2 border-[#16171a] absolute -top-0.5 -left-0.5"></span>' : ''}
                         </div>
                         <div class="min-w-0">
-                            <div class="text-[17px] font-semibold text-white truncate">${escapeHtml(chat.name)}</div>
-                            <div class="text-[15px] text-[#8d9098] truncate mt-0.5">${escapeHtml(chat.preview)}</div>
+                            <div class="text-[15.67px] font-semibold text-white truncate">${escapeHtml(chat.name)}</div>
+                            <div class="text-[13.67px] text-[#8d9098] truncate mt-0.5">${escapeHtml(chat.preview)}</div>
                         </div>
                     </div>
                     <div class="flex items-center gap-2 shrink-0">
-                        <span class="text-[13px] text-[#7f828a]">${escapeHtml(chat.time)}</span>
+                        <span class="text-[11.67px] text-[#7f828a]">${escapeHtml(chat.time)}</span>
                         <svg class="w-4 h-4 text-[#6d7078]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
                         </svg>
@@ -1812,14 +1799,14 @@
                     lastRenderedDate = msg.date;
                     const dateDivider = document.createElement('div');
                     dateDivider.className = 'pt-2 pb-1.5 flex items-center justify-center select-none';
-                    dateDivider.innerHTML = `<span class="text-[13px] font-normal text-[#a5a7af] tracking-tight">${escapeHtml(msg.date)}</span>`;
+                    dateDivider.innerHTML = `<span class="text-[11.67px] font-normal text-[#a5a7af] tracking-tight">${escapeHtml(msg.date)}</span>`;
                     container.appendChild(dateDivider);
                 }
 
                 if (msg.isUnreadMarker) {
                     const divider = document.createElement('div');
                     divider.className = 'py-2 flex items-center justify-center select-none';
-                    divider.innerHTML = `<span class="text-[13.5px] font-medium text-[#8e9098] tracking-tight">아직 안 읽은 메시지</span>`;
+                    divider.innerHTML = `<span class="text-[12.17px] font-medium text-[#8e9098] tracking-tight">아직 안 읽은 메시지</span>`;
                     container.appendChild(divider);
                 }
 
@@ -1828,8 +1815,8 @@
                     wrapper.className = 'flex flex-col items-end';
                     wrapper.innerHTML = `
                         <div class="flex items-end gap-1.5 max-w-[90%]">
-                            <span class="text-[12px] text-[#7c7f87] shrink-0 mb-0.5">${escapeHtml(msg.time)}</span>
-                            <div class="px-4 py-2.5 rounded-[14px] bg-[#7859ff] text-white text-[15.5px] leading-[1.5] shadow">
+                            <span class="text-[10.67px] text-[#7c7f87] shrink-0 mb-0.5">${escapeHtml(msg.time)}</span>
+                            <div class="px-4 py-2.5 rounded-[14px] bg-[#7859ff] text-white text-[14.17px] leading-[1.5] shadow">
                                 ${escapeHtml(msg.text)}
                             </div>
                         </div>
@@ -1838,10 +1825,10 @@
                     wrapper.className = 'flex flex-col items-start';
                     wrapper.innerHTML = `
                         <div class="flex items-end gap-1.5 max-w-[92%]">
-                            <div class="px-4 py-2.5 rounded-[14px] bg-[#2a2b30] text-[#eceef2] text-[15.5px] leading-[1.5]">
+                            <div class="px-4 py-2.5 rounded-[14px] bg-[#2a2b30] text-[#eceef2] text-[14.17px] leading-[1.5]">
                                 ${escapeHtml(msg.text)}
                             </div>
-                            <span class="text-[12px] text-[#7c7f87] shrink-0 mb-0.5">${escapeHtml(msg.time)}</span>
+                            <span class="text-[10.67px] text-[#7c7f87] shrink-0 mb-0.5">${escapeHtml(msg.time)}</span>
                         </div>
                     `;
                 }
@@ -1876,12 +1863,12 @@
                             </svg>
                         </div>
                         <div class="min-w-0">
-                            <div class="text-[16.5px] font-semibold text-white truncate">${escapeHtml(note.title)}</div>
-                            <div class="text-[14.5px] text-[#8d9098] truncate mt-0.5">${escapeHtml(note.preview)}</div>
+                            <div class="text-[15.17px] font-semibold text-white truncate">${escapeHtml(note.title)}</div>
+                            <div class="text-[13.17px] text-[#8d9098] truncate mt-0.5">${escapeHtml(note.preview)}</div>
                         </div>
                     </div>
                     <div class="flex items-center gap-1.5 shrink-0">
-                        <span class="text-[12.5px] text-[#7c7f87]">${escapeHtml(note.time)}</span>
+                        <span class="text-[11.17px] text-[#7c7f87]">${escapeHtml(note.time)}</span>
                         <svg class="w-4 h-4 text-[#6d7078]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
                         </svg>
@@ -2059,11 +2046,11 @@
                     cell.className = 'h-10 flex flex-col items-center justify-center select-none pointer-events-none';
                 }
 
-                let numClass = 'w-8 h-8 rounded-full text-[#e2e4ea] font-normal flex items-center justify-center text-[15.5px] transition-colors';
+                let numClass = 'w-8 h-8 rounded-full text-[#e2e4ea] font-normal flex items-center justify-center text-[14.17px] transition-colors';
                 if (isPurpleSelected) {
-                    numClass = 'w-8 h-8 rounded-full bg-[#7859ff] text-white font-semibold flex items-center justify-center text-[15.5px] shadow transition-colors';
+                    numClass = 'w-8 h-8 rounded-full bg-[#7859ff] text-white font-semibold flex items-center justify-center text-[14.17px] shadow transition-colors';
                 } else if (isBaseHighlight) {
-                    numClass = 'w-8 h-8 rounded-full bg-[#32343a] text-white font-semibold flex items-center justify-center text-[15.5px] transition-colors';
+                    numClass = 'w-8 h-8 rounded-full bg-[#32343a] text-white font-semibold flex items-center justify-center text-[14.17px] transition-colors';
                 }
 
                 const dotHtml = hasEvent
@@ -2087,9 +2074,9 @@
                     row.innerHTML = `
                         <div class="w-[3px] rounded-full ${ev.barColor} shrink-0 my-0.5"></div>
                         <div class="min-w-0">
-                            <div class="text-[17px] font-semibold text-white leading-snug">${escapeHtml(ev.title)}</div>
-                            <div class="text-[14px] text-[#8e9096] mt-0.5">${escapeHtml(ev.meta)}</div>
-                            <div class="text-[14px] text-[#7c7f87] mt-0.5">${escapeHtml(ev.location)}</div>
+                            <div class="text-[15.67px] font-semibold text-white leading-snug">${escapeHtml(ev.title)}</div>
+                            <div class="text-[12.67px] text-[#8e9096] mt-0.5">${escapeHtml(ev.meta)}</div>
+                            <div class="text-[12.67px] text-[#7c7f87] mt-0.5">${escapeHtml(ev.location)}</div>
                         </div>
                     `;
                     eventsContainer.appendChild(row);
@@ -2236,11 +2223,11 @@
                             ${iconSvg}
                         </div>
                         <div class="min-w-0">
-                            <div class="text-[16.5px] font-semibold text-white leading-snug line-clamp-2">${escapeHtml(item.title)}</div>
-                            <div class="text-[14px] text-[#8e9096] truncate mt-0.5">${escapeHtml(item.domain)}</div>
+                            <div class="text-[15.17px] font-semibold text-white leading-snug line-clamp-2">${escapeHtml(item.title)}</div>
+                            <div class="text-[12.67px] text-[#8e9096] truncate mt-0.5">${escapeHtml(item.domain)}</div>
                         </div>
                     </div>
-                    <span class="text-[13px] text-[#8e9096] shrink-0 whitespace-nowrap">${escapeHtml(item.time)}</span>
+                    <span class="text-[11.67px] text-[#8e9096] shrink-0 whitespace-nowrap">${escapeHtml(item.time)}</span>
                 `;
                 card.appendChild(row);
             });
@@ -2289,11 +2276,11 @@
                             ${iconHtml}
                         </div>
                         <div class="min-w-0">
-                            <div class="text-[17px] font-semibold leading-tight truncate ${nameColorClass}">${escapeHtml(call.name)}</div>
-                            <div class="text-[14px] text-[#8e9096] mt-0.5">${escapeHtml(call.label)}</div>
+                            <div class="text-[15.67px] font-semibold leading-tight truncate ${nameColorClass}">${escapeHtml(call.name)}</div>
+                            <div class="text-[12.67px] text-[#8e9096] mt-0.5">${escapeHtml(call.label)}</div>
                         </div>
                     </div>
-                    <span class="text-[14px] text-[#8e9096] shrink-0 whitespace-nowrap">${escapeHtml(call.time)}</span>
+                    <span class="text-[12.67px] text-[#8e9096] shrink-0 whitespace-nowrap">${escapeHtml(call.time)}</span>
                 `;
 
                 container.appendChild(row);
