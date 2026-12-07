@@ -32,14 +32,88 @@
             background-color: #6e6f73;
         }
 
-        /* 전체 UI 글자 크기 약 0.7pt 축소 스케일 */
+        /* 최상위 루트 폰트 크기 축소(약 0.7pt ≈ 0.9px~1px 수준): 기본 16px → 94.5%(약 15.12px) */
         html {
             font-size: 94.5%;
         }
 
-        #phone-frame {
-            zoom: 0.945;
+        /* 고정 px 단위로 지정된 텍스트 요소들을 루트 폰트 스케일(94.5%)에 맞춰 비례 축소 */
+        #phone-frame [class*="text-["] {
+            font-size: calc(var(--tw-text-size, 1rem) * 0.945);
         }
+
+        /* Tailwind 임의 글자 크기(text-[Npx] / text-[Nrem])의 원본 수치를 CSS 변수로 매핑 */
+        #lock-date { --tw-text-size: 18px; }
+        #lock-clock { --tw-text-size: 64px; }
+        #swipe-prompt span { --tw-text-size: 16.5px; }
+
+        #home-clock { --tw-text-size: 34px; }
+        #home-date { --tw-text-size: 15.5px; }
+        #home-screen .app-icon-btn > span { --tw-text-size: 13.5px; }
+        #phone-badge, #messages-badge { --tw-text-size: 12px; }
+
+        #msg-list-view h2,
+        #app-calendar h2,
+        #app-browser h2,
+        #app-wallet h2,
+        #app-settings h2,
+        #app-phone h2 { --tw-text-size: 32px; }
+
+        #msg-unread-summary,
+        #app-browser p.text-\[15px\],
+        #app-wallet p.text-\[15px\],
+        #app-phone p.text-\[15px\] { --tw-text-size: 15px; }
+
+        #chat-header-name { --tw-text-size: 18px; }
+        #msg-chat-view .h-10 > span { --tw-text-size: 15.5px; }
+        #chat-list-container .text-\[17px\] { --tw-text-size: 17px; }
+        #chat-list-container .text-\[15px\] { --tw-text-size: 15px; }
+        #chat-list-container .text-\[13px\] { --tw-text-size: 13px; }
+        #chat-messages-container .text-\[13px\] { --tw-text-size: 13px; }
+        #chat-messages-container .text-\[13\.5px\] { --tw-text-size: 13.5px; }
+        #chat-messages-container .text-\[15\.5px\] { --tw-text-size: 15.5px; }
+        #chat-messages-container .text-\[12px\] { --tw-text-size: 12px; }
+
+        #notes-list-container .text-\[16\.5px\] { --tw-text-size: 16.5px; }
+        #notes-list-container .text-\[14\.5px\] { --tw-text-size: 14.5px; }
+        #notes-list-container .text-\[12\.5px\] { --tw-text-size: 12.5px; }
+        #notes-detail-view .flex.items-center.gap-1 > span { --tw-text-size: 17px; }
+        #note-detail-timestamp { --tw-text-size: 14px; }
+        #note-detail-title { --tw-text-size: 24px; }
+        #note-detail-body { --tw-text-size: 16.5px; }
+
+        #cal-current-year-subtitle { --tw-text-size: 14.5px; }
+        #cal-current-month { --tw-text-size: 18.5px; }
+        #app-calendar .grid-cols-7.text-\[14px\] { --tw-text-size: 14px; }
+        #calendar-days-grid { --tw-text-size: 16px; }
+        #calendar-days-grid span[class*="text-\[15\.5px\]"] { --tw-text-size: 15.5px; }
+        #calendar-events-container .text-\[17px\] { --tw-text-size: 17px; }
+        #calendar-events-container .text-\[14px\] { --tw-text-size: 14px; }
+
+        #app-weather .flex.items-center.gap-1.text-\[15px\] { --tw-text-size: 15px; }
+        #weather-location { --tw-text-size: 25px; }
+        #weather-temp { --tw-text-size: 82px; }
+        #weather-condition { --tw-text-size: 19.5px; }
+        #weather-date-line { --tw-text-size: 15.5px; }
+        #weather-updated-line { --tw-text-size: 14px; }
+
+        #app-browser .h-10.rounded-full > span { --tw-text-size: 15.5px; }
+        #browser-history-container .text-\[16\.5px\] { --tw-text-size: 16.5px; }
+        #browser-history-container .text-\[14px\] { --tw-text-size: 14px; }
+        #browser-history-container .text-\[13px\] { --tw-text-size: 13px; }
+
+        #wallet-transactions-container .text-\[17px\] { --tw-text-size: 17px; }
+        #wallet-transactions-container .text-\[14px\] { --tw-text-size: 14px; }
+
+        #app-settings .text-\[19px\] { --tw-text-size: 19px; }
+        #app-settings .text-\[18px\] { --tw-text-size: 18px; }
+        #app-settings .text-\[17px\] { --tw-text-size: 17px; }
+        #app-settings .text-\[15\.5px\] { --tw-text-size: 15.5px; }
+        #app-settings .text-\[14\.5px\] { --tw-text-size: 14.5px; }
+        #app-settings .text-\[13\.5px\] { --tw-text-size: 13.5px; }
+
+        #call-history-container .text-\[17px\] { --tw-text-size: 17px; }
+        #call-history-container .text-\[14px\] { --tw-text-size: 14px; }
 
         /* 배경 톤 */
         .night-sky-bg {
