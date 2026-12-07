@@ -11,11 +11,12 @@
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "https://placehold.co/192x192/9b111e/ffffff.png?text=AKASHI",
-      "sizes": "192x192",
+      "src": "/akashi-phone/icon.png",
+      "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
-    },
+      "purpose": "any maskable"
+    }
+  ]
     {
       "src": "https://placehold.co/512x512/9b111e/ffffff.png?text=AKASHI",
       "sizes": "512x512",
