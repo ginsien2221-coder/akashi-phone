@@ -1142,6 +1142,14 @@
         const walletTransactionsData = [
             {
                 id: 'tx-1',
+                merchant: '테이코 학생식당',
+                amount: '-¥670',
+                category: '식음료',
+                date: '오후 12:48',
+                memo: '정식 A세트'
+            },
+            {
+                id: 'tx-1',
                 merchant: '미야코 스포츠용품점',
                 amount: '-¥1,280',
                 category: '스포츠',
@@ -1258,6 +1266,12 @@
 
         const browserHistoryData = [
             {
+                title: '테이코 중학교 학생식당 메뉴',
+                domain: '검색',
+                time: '오후 1:36',
+                iconType: 'search'
+            },
+            {
                 title: '경시청 안전확보 대책',
                 domain: 'keishicho.metro.tokyo.lg.jp',
                 time: '오전 12:34',
@@ -1333,12 +1347,37 @@
 
         const chatData = [
             {
+                id: 'momoi',
+                name: '모모이',
+                initial: '모',
+                time: '오후 12:43',
+                unread: true,
+                preview: '아카시군, 지금 다이쨩이랑 같이 학생식...',
+                messages: [
+                    { sender: 'them', text: '정말, 다이쨩도 뭇군도 아카시군 말은 들어서 다행이라니까.', time: '오후 7:49', date: '5월 20일', isUnreadMarker: false },
+                    { sender: 'them', text: '특히 다이쨩은 그동안 연습 빠지고 집에 있는 걸 끌어내느라 얼마나 고생했는지! 정말 골치 아파.', time: '오후 7:52', isUnreadMarker: false },
+                    { sender: 'me', text: '모모이가 고생이 많군.', time: '오후 8:00', isUnreadMarker: false },
+                    { sender: 'me', text: '항상 고맙게 생각하고 있어.', time: '오후 8:03', isUnreadMarker: false },
+                    { sender: 'me', text: '아오미네도 시합에서는 제 몫을 해낼 테니 그 부분은 걱정하지 않는다만...', time: '오후 8:05', isUnreadMarker: false },
+                    { sender: 'me', text: '무라사키바라는 우선 이야기를 하면 들으니 다행이야.', time: '오후 8:06', isUnreadMarker: false },
+                    { sender: 'them', text: '진짜 둘 다 못 말려.', time: '오후 8:10', isUnreadMarker: false },
+                    { sender: 'them', text: '미도링도 예전 같지 않고... 키쨩도 최근에 좀 피곤해 보이고.', time: '오후 8:12', isUnreadMarker: false },
+                    { sender: 'them', text: '테츠군은 무슨 생각 하는 걸까. 말해주면 좋을 텐데.', time: '오후 8:14', isUnreadMarker: false },
+                    { sender: 'me', text: '쿠로코는 그런 부분에서는 과묵한 타입이니까.', time: '오후 8:19', isUnreadMarker: false },
+                    { sender: 'me', text: '본인이 말을 아낀다면 무리하게 캐묻지 않는 편이 나을 수도 있어. 내가 상황을 지켜볼 테니 걱정하지 마.', time: '오후 8:22', isUnreadMarker: false },
+                    { sender: 'them', text: '응, 고마워 아카시군.', time: '오후 8:24', isUnreadMarker: false },
+                    { sender: 'them', text: '앞으로 대회 준비로 바빠지겠지만 같이 힘내보자!', time: '오후 8:25', isUnreadMarker: false },
+                    { sender: 'them', text: '아카시군, 지금 다이쨩이랑 같이 학생식당으로 갈게!', time: '오후 12:43', date: '5월 21일', isUnreadMarker: false },
+                    { sender: 'them', text: '얼른 갈 테니까 조금만 기다려!', time: '오후 12:45', isUnreadMarker: true },
+                ]
+            },
+            {
                 id: 'aomine',
                 name: '아오미네',
                 initial: '아',
-                time: '오전 1:27',
-                unread: false,
-                preview: '신경 쓰지 마.',
+                time: '오후 12:43',
+                unread: true,
+                preview: '그래, 그래. 사츠키랑 같이 간다.',
                 messages: [
                     { sender: 'me', text: '뭐 하는 거야.', time: '오후 5:20', date: '5월 16일', isUnreadMarker: false },
                     { sender: 'me', text: '전화 받아.', time: '오후 5:23', isUnreadMarker: false },
@@ -1352,7 +1391,15 @@
                     { sender: 'me', text: '아오미네.', time: '오전 1:09', date: '5월 21일', isUnreadMarker: false },
                     { sender: 'me', text: '잠시', time: '오전 1:11', isUnreadMarker: false },
                     { sender: 'me', text: '아니, 아니야.', time: '오전 1:24', isUnreadMarker: false },
-                    { sender: 'me', text: '신경 쓰지 마.', time: '오전 1:27', isUnreadMarker: false }
+                    { sender: 'me', text: '신경 쓰지 마.', time: '오전 1:27', isUnreadMarker: false },
+                    { sender: 'them', text: '뭐야? 뭔데, 신경 쓰이게.', time: '오후 12:29', isUnreadMarker: false },
+                    { sender: 'them', text: '야 아카시, 오늘 점심 메뉴 뭐냐?', time: '오후 12:31', isUnreadMarker: false },
+                    { sender: 'me', text: '내가 네 인터넷이야?', time: '오후 12:35', isUnreadMarker: false },
+                    { sender: 'me', text: '정식 A세트는 일식이고 B세트는 돈까스 정식이니까 매점 가지 말고 와.', time: '오후 1:37', isUnreadMarker: false },
+                    { sender: 'them', text: '오, 지금 내려간다.', time: '오후 12:38', isUnreadMarker: false },
+                    { sender: 'them', text: '테츠나 키세한테 자리 맡아놓으라고 해라.', time: '오후 12:40', isUnreadMarker: false },
+                    { sender: 'me', text: '내가 맡아둘 테니까 키세랑 쿠로코 귀찮게 하지 마.', time: '오전 1:42', isUnreadMarker: false },
+                    { sender: 'them', text: '그래, 그래. 사츠키랑 같이 간다.', time: '오후 12:43', isUnreadMarker: true }
                 ]
             },
             {
@@ -1426,29 +1473,6 @@
                     { sender: 'them', text: '엄격하긴.', time: '오전 12:45', isUnreadMarker: false },
                     { sender: 'them', text: '내일 체육관에서 봐요!ヾ(*ゝω・*)ﾉ', time: '오전 12:45', isUnreadMarker: false },
                     { sender: 'me', text: '그래.', time: '오전 12:48', isUnreadMarker: false }
-                ]
-            },
-            {
-                id: 'momoi',
-                name: '모모이',
-                initial: '모',
-                time: '5월 20일',
-                unread: false,
-                preview: '앞으로 대회 준비로 바빠지겠지만 같이...',
-                messages: [
-                    { sender: 'them', text: '정말, 다이쨩도 뭇군도 아카시군 말은 들어서 다행이라니까.', time: '오후 7:49', date: '5월 20일', isUnreadMarker: false },
-                    { sender: 'them', text: '특히 다이쨩은 그동안 연습 빠지고 집에 있는 걸 끌어내느라 얼마나 고생했는지! 정말 골치 아파.', time: '오후 7:52', isUnreadMarker: false },
-                    { sender: 'me', text: '모모이가 고생이 많군.', time: '오후 8:00', isUnreadMarker: false },
-                    { sender: 'me', text: '항상 고맙게 생각하고 있어.', time: '오후 8:03', isUnreadMarker: false },
-                    { sender: 'me', text: '아오미네도 시합에서는 제 몫을 해낼 테니 그 부분은 걱정하지 않는다만...', time: '오후 8:05', isUnreadMarker: false },
-                    { sender: 'me', text: '무라사키바라는 우선 이야기를 하면 들으니 다행이야.', time: '오후 8:06', isUnreadMarker: false },
-                    { sender: 'them', text: '진짜 둘 다 못 말려.', time: '오후 8:10', isUnreadMarker: false },
-                    { sender: 'them', text: '미도링도 예전 같지 않고... 키쨩도 최근에 좀 피곤해 보이고.', time: '오후 8:12', isUnreadMarker: false },
-                    { sender: 'them', text: '테츠군은 무슨 생각 하는 걸까. 말해주면 좋을 텐데.', time: '오후 8:14', isUnreadMarker: false },
-                    { sender: 'me', text: '쿠로코는 그런 부분에서는 과묵한 타입이니까.', time: '오후 8:19', isUnreadMarker: false },
-                    { sender: 'me', text: '본인이 말을 아낀다면 무리하게 캐묻지 않는 편이 나을 수도 있어. 내가 상황을 지켜볼 테니 걱정하지 마.', time: '오후 8:22', isUnreadMarker: false },
-                    { sender: 'them', text: '응, 고마워 아카시군.', time: '오후 8:24', isUnreadMarker: false },
-                    { sender: 'them', text: '앞으로 대회 준비로 바빠지겠지만 같이 힘내보자!', time: '오후 8:25', isUnreadMarker: false }
                 ]
             },
             {
@@ -2272,7 +2296,7 @@
             if (mode === 'day') {
                 section.classList.add('weather-bg-day');
                 if (locationEl) locationEl.textContent = '도쿄 미나토구';
-                if (tempEl) tempEl.textContent = '18°';
+                if (tempEl) tempEl.textContent = '21°';
                 if (condEl) condEl.textContent = '맑음';
                 if (decor) {
                     decor.innerHTML = `
