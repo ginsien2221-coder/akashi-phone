@@ -926,7 +926,7 @@
                     <div class="px-4 py-3.5 flex items-center justify-between gap-3">
                         <span class="text-[16px] font-medium text-white">배터리</span>
                         <div class="flex items-center gap-2 text-[14.5px] text-[#8e9096]">
-                            <span>88%</span>
+                            <span>54%</span>
                             <div class="w-6 h-3.5 rounded-[3.5px] border border-[#9ea0a6] p-[1.5px] flex items-center relative">
                                 <div class="w-[88%] h-full bg-[#d4d6dc] rounded-[1.5px]"></div>
                             </div>
@@ -1235,12 +1235,21 @@
             {
                 year: 2023,
                 month: 5,
+                day: 25,
+                barColor: 'bg-[#7859ff]',
+                title: '승마 클럽 정기 레슨',
+                meta: '5월 25일 | 오전 9:00 - 오전 10:30',
+                location: '도쿄 승마 클럽'
+            },
+            {
+                year: 2023,
+                month: 5,
                 day: 26,
                 barColor: 'bg-[#7859ff]',
                 title: '키세와 오후 약속',
                 meta: '5월 26일 | 오후 3:00 - 오후 9:00',
                 location: '롯폰기 모리 정원'
-            },
+            }
         ];
 
         const callHistoryData = [
@@ -1508,6 +1517,15 @@
 
         const notesData = [
             {
+                id: 'note-2',
+                title: '기적의 세대 전술 로테이션...',
+                fullTitle: '기적의 세대 전술 로테이션 점검',
+                preview: '- 아오미네: 개인 기량은 최고조이나 단독...',
+                time: '오후 4:38',
+                fullTimestamp: '5월 21일 오후 4:38',
+                body: '- 아오미네: 개인 기량은 최고조이나 단독 돌파 비중 증가. 패스 루트 강제 연습 필요\n- 미도리마: 성공률 100% 유지 중. 체력 안배를 위한 오프볼 스크린 동선 수정\n- 무라사키바라: 골밑 수비 완벽. 공격 리바운드 가담 빈도 상향 조절\n- 쿠로코: 미스디렉션 효과 시간 재검토. 3쿼터 승부처 투입\n- 키세: 올라운더로서 공수 전환의 핵심. 카피 속도가 빨라진 만큼 체력 소모량 모니터링 필수'
+            },
+            {
                 id: 'note-3',
                 title: '전중 대회 준비 계획 메모',
                 preview: '- 여름방학 합숙 후보지 검토 (현재 시즈오카...',
@@ -1563,7 +1581,7 @@
                 preview: '- 아오미네의 개인 기량 극대화, 모모이의...',
                 time: '5월 16일',
                 fullTimestamp: '5월 16일 오후 10:15',
-                body: '- 아오미네의 개인 기량 극대화, 모모이의 정보 분석 기반 수비\n- 미도리마의 3점 슛 정밀도 상승, 인사이드 보강 여부 확인\n- 키세의 카피 유지 시간 및 팀 연계 플레이 변화 분석 필요'
+                body: '- 아오미네의 개인 기량 극대화, 모모이의 정보 분석 기반 수비\n- 미도리마의 3점 슛 정밀도 상승, 인사이드 보강 여부 확인\n- 키세의 카피 속도 및 팀 연계 플레이 변화 분석 필요'
             },
             {
                 id: 'note-10',
@@ -2262,7 +2280,7 @@
 
         // 흐림 날씨 플러그인 스위치: true로 설정하면 시간대와 무관하게 '구름 많음(17°)'이 적용되고,
         // false로 설정하면 휴대폰 현재 시간에 따라 낮(07:00~17:59)과 밤(18:00~06:59)이 자동 전환됩니다.
-        const WEATHER_CLOUDY_PLUGIN = false;
+        const WEATHER_CLOUDY_PLUGIN = true;
 
         function getAutoWeatherPeriod() {
             if (WEATHER_CLOUDY_PLUGIN) return 'cloudy';
@@ -2306,7 +2324,7 @@
             } else if (mode === 'cloudy') {
                 section.classList.add('weather-bg-cloudy');
                 if (locationEl) locationEl.textContent = '도쿄 미나토구';
-                if (tempEl) tempEl.textContent = '17°';
+                if (tempEl) tempEl.textContent = '16°';
                 if (condEl) condEl.textContent = '구름 많음';
                 if (decor) {
                     decor.innerHTML = `
