@@ -1425,7 +1425,7 @@ document.addEventListener('backbutton', function (e) {
                 merchant: '마루젠 서점 도쿄 본점',
                 amount: '-¥1,290',
                 category: '도서',
-                date: '오후 6:17',
+                date: '5월 22일',
                 memo: '제왕학의 역사와 실천'
             },
             {
@@ -1433,7 +1433,7 @@ document.addEventListener('backbutton', function (e) {
                 merchant: '테이코 매점',
                 amount: '-¥330',
                 category: '식음료',
-                date: '오후 12:45',
+                date: '5월 22일',
                 memo: '메론빵 및 우유'
             },
             {
@@ -1549,9 +1549,9 @@ document.addEventListener('backbutton', function (e) {
         ];
 
         const callHistoryData = [
-            { id: 'call-1', name: '아오미네 (2)', label: '부재중', time: '오후 9:12', type: 'missed', isMissed: true, badgeUnread: true },
-            { id: 'call-1', name: '키세', label: '발신 | 28:50', time: '오후 8:43', type: 'outgoing', isMissed: false, badgeUnread: false },
-            { id: 'call-1', name: '아버지', label: '발신 | 3:12', time: '5월 21일', type: 'outgoing', isMissed: false, badgeUnread: true },
+            { id: 'call-1', name: '아오미네 (2)', label: '부재중', time: '5월 22일', type: 'missed', isMissed: true, badgeUnread: false },
+            { id: 'call-1', name: '키세', label: '발신 | 28:50', time: '5월 22일', type: 'outgoing', isMissed: false, badgeUnread: false },
+            { id: 'call-1', name: '아버지', label: '발신 | 3:12', time: '5월 21일', type: 'outgoing', isMissed: false, badgeUnread: false },
             { id: 'call-1', name: '아버지', label: '부재중', time: '5월 21일', type: 'missed', isMissed: true, badgeUnread: false },
             { id: 'call-1', name: '무라사키바라', label: '발신 | 2:16', time: '5월 20일', type: 'outgoing', isMissed: false, badgeUnread: false },
             { id: 'call-1', name: '모모이', label: '발신 | 4:20', time: '5월 20일', type: 'outgoing', isMissed: false, badgeUnread: false },
@@ -1659,9 +1659,9 @@ document.addEventListener('backbutton', function (e) {
                 id: 'aomine',
                 name: '아오미네',
                 initial: '아',
-                time: '오후 9:30',
+                time: '5월 22일',
                 unread: true,
-                preview: '난 모른다 이제. 아카시 네가 해결해라.',
+                preview: '아카시! 야!!',
                 messages: [
                     { sender: 'me', text: '뭐 하는 거야.', time: '오후 5:20', date: '5월 16일', isUnreadMarker: false },
                     { sender: 'me', text: '전화 받아.', time: '오후 5:23', isUnreadMarker: false },
@@ -1684,18 +1684,26 @@ document.addEventListener('backbutton', function (e) {
                     { sender: 'them', text: '테츠나 키세한테 자리 맡아놓으라고 해라.', time: '오후 12:40', isUnreadMarker: false },
                     { sender: 'me', text: '내가 맡아둘 테니까 키세랑 쿠로코 귀찮게 하지 마.', time: '오전 1:42', isUnreadMarker: false },
                     { sender: 'them', text: '그래, 그래. 사츠키랑 같이 간다.', time: '오후 12:43', isUnreadMarker: false },
-                    { sender: 'them', text: '야, 아카시.', time: '오후 9:15', date: '5월 22일', isUnreadMarker: true },
+                    { sender: 'them', text: '야, 아카시.', time: '오후 9:15', date: '5월 22일', isUnreadMarker: false },
                     { sender: 'them', text: '전화 받아 급하다고.', time: '오후 9:15', isUnreadMarker: false },
                     { sender: 'them', text: '사츠키가 내일 레몬 절임 만들어온다고 하잖아 이거 어쩔 거야.', time: '오후 9:17', isUnreadMarker: false },
                     { sender: 'them', text: '너는 날 잡지 말고 이런 거나 좀 잡으라고.', time: '오후 9:18', isUnreadMarker: false },
-                    { sender: 'them', text: '난 모른다 이제. 아카시 네가 해결해라.', time: '오후 9:30', isUnreadMarker: false }
+                    { sender: 'them', text: '난 모른다 이제. 아카시 네가 해결해라.', time: '오후 9:30', isUnreadMarker: false },
+                    { sender: 'me', text: '...레몬 절임?', time: '오후 10:42', isUnreadMarker: false },
+                    { sender: 'me', text: '모모이는 또 왜 그런 짓을.', time: '오후 10:44', isUnreadMarker: false },
+                    { sender: 'them', text: '물어보니 테츠 걸 만들면서 우리 것도 같이 만든단다.', time: '오후 10:50', isUnreadMarker: false },
+                    { sender: 'them', text: '네가 어떻게 좀 해. 주장이잖아.', time: '오후 10:53', isUnreadMarker: false },
+                    { sender: 'me', text: '못 먹을 정도니 만들지 말라고 할 수도 없고 큰일이군.', time: '오후 10:55', isUnreadMarker: false },
+                    { sender: 'me', text: '아오미네 네가 책임지고 먹도록 해. 소꿉친구잖아.', time: '오후 10:56', isUnreadMarker: false },
+                    { sender: 'them', text: '무슨 상관인데 그게!?', time: '오후 10:59', isUnreadMarker: false },
+                    { sender: 'them', text: '아카시! 야!!', time: '오후 11:00', isUnreadMarker: true }
                 ]
             },
             {
                 id: 'murasakibara',
                 name: '무라사키바라',
                 initial: '무',
-                time: '오후 4:18',
+                time: '5월 22일',
                 unread: false,
                 preview: '체온계를 들이밀지 않는 걸 다행으로 알...',
                 messages: [
@@ -1714,7 +1722,7 @@ document.addEventListener('backbutton', function (e) {
                 id: 'momoi',
                 name: '모모이',
                 initial: '모',
-                time: '오전 7:06',
+                time: '5월 22일',
                 unread: false,
                 preview: '너무해 아카시군... 알겠어!',
                 messages: [
