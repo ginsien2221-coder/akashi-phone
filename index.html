@@ -2436,7 +2436,7 @@ document.addEventListener('backbutton', function (e) {
                 if (msg.sender === 'me') {
                     wrapper.className = 'flex flex-col items-end';
                     wrapper.innerHTML = `
-                        <div class="flex items-end gap-1.5 max-w-[92%]">
+                        <div class="flex items-end gap-1.5 max-w-[97%]">
                             <span class="text-[11px] text-[#7c7f87] shrink-0 mb-0.5">${escapeHtml(msg.time)}</span>
                             <div class="px-3 py-2 rounded-[16px] rounded-br-[4px] bg-[#7859ff] text-white text-[15px] leading-[1.4] shadow">
                                 ${escapeHtml(msg.text)}
@@ -2446,8 +2446,8 @@ document.addEventListener('backbutton', function (e) {
                 } else {
                     wrapper.className = 'flex flex-col items-start';
                     wrapper.innerHTML = `
-                        <div class="flex items-end gap-1.5 max-w-[92%]">
-                            <div class="px-3 py-2 rounded-[16px] rounded-br-[4px] bg-[#2a2b30] text-[#eceef2] text-[15px] leading-[1.4]">
+                        <div class="flex items-end gap-1.5 max-w-[97%]">
+                            <div class="px-3 py-2 rounded-[16px] rounded-bl-[4px] bg-[#2a2b30] text-[#eceef2] text-[15px] leading-[1.4]">
                                 ${escapeHtml(msg.text)}
                             </div>
                             <span class="text-[11px] text-[#7c7f87] shrink-0 mb-0.5">${escapeHtml(msg.time)}</span>
