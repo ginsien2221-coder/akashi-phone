@@ -1574,6 +1574,7 @@ document.addEventListener('backbutton', function (e) {
         ];
 
         const callHistoryData = [
+            { id: 'call-2', name: '키세', label: '수신 | 21:40', time: '5월 24일', type: 'incoming', isMissed: false, badgeUnread: false },
             { id: 'call-1', name: '미도리마', label: '발신 | 4:27', time: '5월 23일', type: 'outgoing', isMissed: false, badgeUnread: false },
             { id: 'call-1', name: '아오미네 (2)', label: '부재중', time: '5월 22일', type: 'missed', isMissed: true, badgeUnread: false },
             { id: 'call-1', name: '키세', label: '발신 | 28:50', time: '5월 22일', type: 'outgoing', isMissed: false, badgeUnread: false },
@@ -2790,8 +2791,8 @@ document.addEventListener('backbutton', function (e) {
                 }
             } else {
                 section.classList.add('weather-bg-night');
-                if (locationEl) locationEl.textContent = '도쿄 미나토구';
-                if (tempEl) tempEl.textContent = '20°';
+                if (locationEl) locationEl.textContent = '도쿄 미나토구 롯폰';
+                if (tempEl) tempEl.textContent = '21°';
                 if (condEl) condEl.textContent = '맑음';
                 if (decor) {
                     decor.innerHTML = `
