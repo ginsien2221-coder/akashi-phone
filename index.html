@@ -1422,10 +1422,34 @@ document.addEventListener('backbutton', function (e) {
         const walletTransactionsData = [
             {
                 id: 'tx-1',
+                merchant: '로손 롯폰기점',
+                amount: '-¥190',
+                category: '선물',
+                date: '5월 26일',
+                memo: '쟈가리코 사라다맛'
+            },
+            {
+                id: 'tx-1',
+                merchant: '하브스 롯폰기 힐즈점',
+                amount: '-¥1,380',
+                category: '선물',
+                date: '5월 26일',
+                memo: '푸딩 2개입'
+            },
+            {
+                id: 'tx-1',
+                merchant: '하브스 롯폰기 힐즈점',
+                amount: '-¥7,290',
+                category: '선물',
+                date: '5월 26일',
+                memo: '푸딩 6개입, 과일 밀크레이프, 링슈'
+            },
+            {
+                id: 'tx-1',
                 merchant: '롯폰기 Mētis 레스토랑',
                 amount: '-¥26,000',
                 category: '식음료',
-                date: '오후 7:20',
+                date: '5월 26일',
                 memo: '프라이빗 룸 디너 코스 2인'
             },
             {
@@ -1433,7 +1457,7 @@ document.addEventListener('backbutton', function (e) {
                 merchant: 'Demmers Teehaus 롯폰기점',
                 amount: '-¥4,460',
                 category: '식음료',
-                date: '오후 3:17',
+                date: '5월 26일',
                 memo: '밀푀유 4개 및 얼그레이 홍차 1잔, 밀크티 1잔'
             },
             {
@@ -1590,9 +1614,9 @@ document.addEventListener('backbutton', function (e) {
         ];
 
         const callHistoryData = [
-            { id: 'call-1', name: '무라사키바라', label: '부재중', time: '오후 5:10', type: 'missed', isMissed: true, badgeUnread: true },
-            { id: 'call-2', name: '키세', label: '발신 | 3:25', time: '오후 2:46', type: 'outgoing', isMissed: false, badgeUnread: false },
-            { id: 'call-1', name: '쿠로코', label: '부재중', time: '오후 2:30', type: 'missed', isMissed: true, badgeUnread: true },
+            { id: 'call-1', name: '무라사키바라', label: '부재중', time: '5월 26일', type: 'missed', isMissed: true, badgeUnread: true },
+            { id: 'call-2', name: '키세', label: '발신 | 3:25', time: '5월 26일', type: 'outgoing', isMissed: false, badgeUnread: false },
+            { id: 'call-1', name: '쿠로코', label: '부재중', time: '5월 26일', type: 'missed', isMissed: true, badgeUnread: true },
             { id: 'call-2', name: '키세', label: '수신 | 21:40', time: '5월 24일', type: 'incoming', isMissed: false, badgeUnread: false },
             { id: 'call-1', name: '미도리마', label: '발신 | 4:27', time: '5월 23일', type: 'outgoing', isMissed: false, badgeUnread: false },
             { id: 'call-1', name: '아오미네 (2)', label: '부재중', time: '5월 22일', type: 'missed', isMissed: true, badgeUnread: false },
@@ -1753,9 +1777,9 @@ document.addEventListener('backbutton', function (e) {
                 id: 'murasakibara',
                 name: '무라사키바라',
                 initial: '무',
-                time: '오후 7:02',
+                time: '5월 26일',
                 unread: true,
-                preview: '체온계를 들이밀지 않는 걸 다행으로 알...',
+                preview: '아참 쟈가리코 사라다맛도 부탁해~',
                 messages: [
                     { sender: 'them', text: '아카칭 나 오늘 아픈 것 같은데 부활동 빠져도 돼?', time: '오후 3:59', date: '5월 22일', isUnreadMarker: false },
                     { sender: 'me', text: '직접 확인해볼 테니 우선 체육관으로 와.', time: '오후 4:05', isUnreadMarker: false },
