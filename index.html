@@ -926,7 +926,7 @@
                     <div class="px-4 py-3.5 flex items-center justify-between gap-3">
                         <span class="text-[16px] font-medium text-white">배터리</span>
                         <div class="flex items-center gap-2 text-[14.5px] text-[#8e9096]">
-                            <span>92%</span>
+                            <span>86%</span>
                             <div class="w-6 h-3.5 rounded-[3.5px] border border-[#9ea0a6] p-[1.5px] flex items-center relative">
                                 <div class="w-[88%] h-full bg-[#d4d6dc] rounded-[1.5px]"></div>
                             </div>
@@ -1422,6 +1422,22 @@ document.addEventListener('backbutton', function (e) {
         const walletTransactionsData = [
             {
                 id: 'tx-1',
+                merchant: '롯폰기 Mētis 레스토랑',
+                amount: '-¥26,000',
+                category: '식음료',
+                date: '오후 7:20',
+                memo: '프라이빗 룸 디너 코스 2인'
+            },
+            {
+                id: 'tx-1',
+                merchant: 'Demmers Teehaus 롯폰기점',
+                amount: '-¥4,460',
+                category: '식음료',
+                date: '오후 3:17',
+                memo: '밀푀유 4개 및 얼그레이 홍차 1잔, 밀크티 1잔'
+            },
+            {
+                id: 'tx-1',
                 merchant: '테이코 매점',
                 amount: '-¥560',
                 category: '식음료',
@@ -1574,6 +1590,9 @@ document.addEventListener('backbutton', function (e) {
         ];
 
         const callHistoryData = [
+            { id: 'call-1', name: '무라사키바라', label: '부재중', time: '오후 5:10', type: 'missed', isMissed: true, badgeUnread: true },
+            { id: 'call-2', name: '키세', label: '발신 | 3:25', time: '오후 2:46', type: 'outgoing', isMissed: false, badgeUnread: false },
+            { id: 'call-1', name: '쿠로코', label: '부재중', time: '오후 2:30', type: 'missed', isMissed: true, badgeUnread: true },
             { id: 'call-2', name: '키세', label: '수신 | 21:40', time: '5월 24일', type: 'incoming', isMissed: false, badgeUnread: false },
             { id: 'call-1', name: '미도리마', label: '발신 | 4:27', time: '5월 23일', type: 'outgoing', isMissed: false, badgeUnread: false },
             { id: 'call-1', name: '아오미네 (2)', label: '부재중', time: '5월 22일', type: 'missed', isMissed: true, badgeUnread: false },
@@ -1601,6 +1620,18 @@ document.addEventListener('backbutton', function (e) {
         ];
 
         const browserHistoryData = [
+            {
+                title: '롯폰기 유명 찻집 및 디저트',
+                domain: 'Roppongi-dessert.co.jp',
+                time: '5월 24일',
+                iconType: 'search'
+            },
+            {
+                title: '롯폰기 찻집 예약 시스템',
+                domain: '검색',
+                time: '5월 24일',
+                iconType: 'search'
+            },
             {
                 title: '도쿄도 전중 대회 예선 공식 대진표 안내',
                 domain: 'tokyo-jrbasketball.jp',
@@ -1718,6 +1749,35 @@ document.addEventListener('backbutton', function (e) {
         ];
 
         const chatData = [
+            {
+                id: 'murasakibara',
+                name: '무라사키바라',
+                initial: '무',
+                time: '오후 7:02',
+                unread: true,
+                preview: '체온계를 들이밀지 않는 걸 다행으로 알...',
+                messages: [
+                    { sender: 'them', text: '아카칭 나 오늘 아픈 것 같은데 부활동 빠져도 돼?', time: '오후 3:59', date: '5월 22일', isUnreadMarker: false },
+                    { sender: 'me', text: '직접 확인해볼 테니 우선 체육관으로 와.', time: '오후 4:05', isUnreadMarker: false },
+                    { sender: 'them', text: '에-', time: '오후 4:06', isUnreadMarker: false },
+                    { sender: 'them', text: '우마이봉 사러 가야 한단 말이야...', time: '오후 4:07', isUnreadMarker: false },
+                    { sender: 'me', text: '무라사키바라.', time: '오후 4:09', isUnreadMarker: false },
+                    { sender: 'them', text: '응?', time: '오후 4:11', isUnreadMarker: false },
+                    { sender: 'me', text: '5분 줄 테니 당장 체육관으로 오도록 해.', time: '오후 4:14', isUnreadMarker: false },
+                    { sender: 'them', text: '아카칭 정말 너무 빡빡한 거구.', time: '오후 4:16', isUnreadMarker: false },
+                    { sender: 'me', text: '체온계를 들이밀지 않는 걸 다행으로 알아.', time: '오후 4:18', isUnreadMarker: false },
+                    { sender: 'them', text: '아카칭 오늘 키세칭이랑 약속 있다며?', time: '오후 5:13', date: '5월 26일', isUnreadMarker: false },
+                    { sender: 'me', text: '...그걸 무라사키바라 네가 왜 알고 있는 거지?', time: '오후 5:27', isUnreadMarker: false },
+                    { sender: 'them', text: '키세칭이 쿠로칭한테 말했는데 쿠로칭이 삿칭한테 이야기하고 삿칭은 미네칭한테 말해버리고 미네칭은 나한테 얘기했거든.', time: '오후 5:30', isUnreadMarker: false },
+                    { sender: 'me', text: '우선 굉장히 할 말이 많은 건 둘째치고.', time: '오후 5:42', isUnreadMarker: false },
+                    { sender: 'me', text: '쿠로코에게는 몇 마디 해둬야겠군.', time: '오후 5:43', isUnreadMarker: false },
+                    { sender: 'them', text: '쿠로칭도 참 불쌍하구.', time: '오후 5:45', isUnreadMarker: false },
+                    { sender: 'them', text: '아카칭 오는 길에 내거 푸딩 좀 사다줘.', time: '오후 5:46', isUnreadMarker: false },
+                    { sender: 'me', text: '알았으니 모든 사람들한테 내 일정을 말하고 다니는 건 그만둬.', time: '오후 5:50', isUnreadMarker: false },
+                    { sender: 'them', text: '나는 아무 말도 안 했어. 키세칭이랑 쿠로칭이랑 삿칭이랑 미네칭이 그랬지.', time: '오후 5:52', isUnreadMarker: true },
+                    { sender: 'them', text: '아참 쟈가리코 사라다맛도 부탁해~', time: '오후 7:02', isUnreadMarker: false },
+                ]
+            },
             {
                 id: 'kise',
                 name: '키세',
@@ -1840,25 +1900,6 @@ document.addEventListener('backbutton', function (e) {
                 ]
             },
             {
-                id: 'murasakibara',
-                name: '무라사키바라',
-                initial: '무',
-                time: '5월 22일',
-                unread: false,
-                preview: '체온계를 들이밀지 않는 걸 다행으로 알...',
-                messages: [
-                    { sender: 'them', text: '아카칭 나 오늘 아픈 것 같은데 부활동 빠져도 돼?', time: '오후 3:59', date: '5월 22일', isUnreadMarker: false },
-                    { sender: 'me', text: '직접 확인해볼 테니 우선 체육관으로 와.', time: '오후 4:05', isUnreadMarker: false },
-                    { sender: 'them', text: '에-', time: '오후 4:06', isUnreadMarker: false },
-                    { sender: 'them', text: '우마이봉 사러 가야 한단 말이야...', time: '오후 4:07', isUnreadMarker: false },
-                    { sender: 'me', text: '무라사키바라.', time: '오후 4:09', isUnreadMarker: false },
-                    { sender: 'them', text: '응?', time: '오후 4:11', isUnreadMarker: false },
-                    { sender: 'me', text: '5분 줄 테니 당장 체육관으로 오도록 해.', time: '오후 4:14', isUnreadMarker: false },
-                    { sender: 'them', text: '아카칭 정말 너무 빡빡한 거구.', time: '오후 4:16', isUnreadMarker: false },
-                    { sender: 'me', text: '체온계를 들이밀지 않는 걸 다행으로 알아.', time: '오후 4:18', isUnreadMarker: false }
-                ]
-            },
-            {
                 id: 'momoi',
                 name: '모모이',
                 initial: '모',
@@ -1949,6 +1990,30 @@ document.addEventListener('backbutton', function (e) {
         ];
 
         const notesData = [
+            {
+                id: 'note-20',
+                title: '키세의 누나들 선물용 다과',
+                preview: '과일 밀크레이프, 링슈, 푸딩',
+                time: '5월 25일',
+                fullTimestamp: '5월 25일 오후 11:09',
+                body: '과일 밀크레이프, 링슈, 푸딩\n- 짐을 들고 다니지 않도록 귀갓길에 구매\n- 푸딩은 1인 2개로 구매할 것.'
+            },
+            {
+                id: 'note-21',
+                title: '키세 기호 및 주의 사항',
+                preview: '차보다는 디저트를 선호 (테린느, 화과자)',
+                time: '5월 25일',
+                fullTimestamp: '5월 25일 오후 11:00',
+                body: '차보다는 디저트를 선호 (테린느, 화과자)\n- 주위의 시선이 집중되는 오픈 테이블 지양\n- 화요일 촬영 스케줄을 고려해 당도 조절 가능한 메뉴 선정'
+            },
+            {
+                id: 'note-22',
+                title: '롯폰기 일대 찻집 모음',
+                preview: '- 아오노 혼텐 (교토 말차, 오차즈케·계절...)',
+                time: '5월 25일',
+                fullTimestamp: '5월 25일 오후 10:32',
+                body: '- 아오노 혼텐 (녹차, 오차즈케·계절 메뉴)\n- 차노니와 도쿄점 (치즈케이크, 테린느)\n- Demmers Teehaus (밀크티, 과일·허브 홍차, 밀푀유)'
+            },
             {
                 id: 'note-23',
                 title: '1군 스타팅 멤버 평가 및 전술...',
@@ -2791,8 +2856,8 @@ document.addEventListener('backbutton', function (e) {
                 }
             } else {
                 section.classList.add('weather-bg-night');
-                if (locationEl) locationEl.textContent = '도쿄 미나토구 롯폰기';
-                if (tempEl) tempEl.textContent = '21°';
+                if (locationEl) locationEl.textContent = '도쿄 미나토구';
+                if (tempEl) tempEl.textContent = '18°';
                 if (condEl) condEl.textContent = '맑음';
                 if (decor) {
                     decor.innerHTML = `
