@@ -926,7 +926,7 @@
                     <div class="px-4 py-3.5 flex items-center justify-between gap-3">
                         <span class="text-[16px] font-medium text-white">배터리</span>
                         <div class="flex items-center gap-2 text-[14.5px] text-[#8e9096]">
-                            <span>86%</span>
+                            <span>95%</span>
                             <div class="w-6 h-3.5 rounded-[3.5px] border border-[#9ea0a6] p-[1.5px] flex items-center relative">
                                 <div class="w-[88%] h-full bg-[#d4d6dc] rounded-[1.5px]"></div>
                             </div>
@@ -1422,6 +1422,22 @@ document.addEventListener('backbutton', function (e) {
         const walletTransactionsData = [
             {
                 id: 'tx-1',
+                merchant: '마루젠 서점 도쿄 본점',
+                amount: '-¥3,450',
+                category: '도서',
+                date: '5월 27일',
+                memo: '스포츠 통계학 및 장기 정석집'
+            },
+            {
+                id: 'tx-1',
+                merchant: '테이코 학생식당',
+                amount: '-¥630',
+                category: '식음료',
+                date: '5월 27일',
+                memo: '정식 B세트'
+            },
+            {
+                id: 'tx-1',
                 merchant: '로손 롯폰기점',
                 amount: '-¥190',
                 category: '선물',
@@ -1614,9 +1630,13 @@ document.addEventListener('backbutton', function (e) {
         ];
 
         const callHistoryData = [
-            { id: 'call-1', name: '무라사키바라', label: '부재중', time: '5월 26일', type: 'missed', isMissed: true, badgeUnread: true },
+            { id: 'call-2', name: '키세', label: '수신 | 43:58', time: '5월 27일', type: 'incoming', isMissed: false, badgeUnread: false },
+            { id: 'call-1', name: '미도리마', label: '발신 | 5:14', time: '5월 27일', type: 'outgoing', isMissed: false, badgeUnread: false },
+            { id: 'call-2', name: '아버지', label: '수신 | 2:17', time: '5월 27일', type: 'incoming', isMissed: false, badgeUnread: false },
+            { id: 'call-2', name: '키세', label: '수신 | 28:30', time: '5월 26일', type: 'incoming', isMissed: false, badgeUnread: false },
+            { id: 'call-1', name: '무라사키바라', label: '부재중', time: '5월 26일', type: 'missed', isMissed: true, badgeUnread: false },
             { id: 'call-2', name: '키세', label: '발신 | 3:25', time: '5월 26일', type: 'outgoing', isMissed: false, badgeUnread: false },
-            { id: 'call-1', name: '쿠로코', label: '부재중', time: '5월 26일', type: 'missed', isMissed: true, badgeUnread: true },
+            { id: 'call-1', name: '쿠로코', label: '부재중', time: '5월 26일', type: 'missed', isMissed: true, badgeUnread: false },
             { id: 'call-2', name: '키세', label: '수신 | 21:40', time: '5월 24일', type: 'incoming', isMissed: false, badgeUnread: false },
             { id: 'call-1', name: '미도리마', label: '발신 | 4:27', time: '5월 23일', type: 'outgoing', isMissed: false, badgeUnread: false },
             { id: 'call-1', name: '아오미네 (2)', label: '부재중', time: '5월 22일', type: 'missed', isMissed: true, badgeUnread: false },
@@ -1778,7 +1798,7 @@ document.addEventListener('backbutton', function (e) {
                 name: '무라사키바라',
                 initial: '무',
                 time: '5월 26일',
-                unread: true,
+                unread: false,
                 preview: '아참 쟈가리코 사라다맛도 부탁해~',
                 messages: [
                     { sender: 'them', text: '아카칭 나 오늘 아픈 것 같은데 부활동 빠져도 돼?', time: '오후 3:59', date: '5월 22일', isUnreadMarker: false },
@@ -1798,7 +1818,7 @@ document.addEventListener('backbutton', function (e) {
                     { sender: 'them', text: '쿠로칭도 참 불쌍하구.', time: '오후 5:45', isUnreadMarker: false },
                     { sender: 'them', text: '아카칭 오는 길에 내거 푸딩 좀 사다줘.', time: '오후 5:46', isUnreadMarker: false },
                     { sender: 'me', text: '알았으니 모든 사람들한테 내 일정을 말하고 다니는 건 그만둬.', time: '오후 5:50', isUnreadMarker: false },
-                    { sender: 'them', text: '나는 아무 말도 안 했어. 키세칭이랑 쿠로칭이랑 삿칭이랑 미네칭이 그랬지.', time: '오후 5:52', isUnreadMarker: true },
+                    { sender: 'them', text: '나는 아무 말도 안 했어. 키세칭이랑 쿠로칭이랑 삿칭이랑 미네칭이 그랬지.', time: '오후 5:52', isUnreadMarker: false },
                     { sender: 'them', text: '아참 쟈가리코 사라다맛도 부탁해~', time: '오후 7:02', isUnreadMarker: false },
                 ]
             },
@@ -2861,7 +2881,7 @@ document.addEventListener('backbutton', function (e) {
             if (mode === 'day') {
                 section.classList.add('weather-bg-day');
                 if (locationEl) locationEl.textContent = '도쿄 미나토구';
-                if (tempEl) tempEl.textContent = '24°';
+                if (tempEl) tempEl.textContent = '26°';
                 if (condEl) condEl.textContent = '맑음';
                 if (decor) {
                     decor.innerHTML = `
@@ -2871,7 +2891,7 @@ document.addEventListener('backbutton', function (e) {
             } else if (mode === 'cloudy') {
                 section.classList.add('weather-bg-cloudy');
                 if (locationEl) locationEl.textContent = '도쿄 미나토구';
-                if (tempEl) tempEl.textContent = '13°';
+                if (tempEl) tempEl.textContent = '18°';
                 if (condEl) condEl.textContent = '구름 많음';
                 if (decor) {
                     decor.innerHTML = `
@@ -2881,7 +2901,7 @@ document.addEventListener('backbutton', function (e) {
             } else {
                 section.classList.add('weather-bg-night');
                 if (locationEl) locationEl.textContent = '도쿄 미나토구';
-                if (tempEl) tempEl.textContent = '18°';
+                if (tempEl) tempEl.textContent = '21°';
                 if (condEl) condEl.textContent = '맑음';
                 if (decor) {
                     decor.innerHTML = `
