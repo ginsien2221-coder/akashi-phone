@@ -1665,6 +1665,24 @@ document.addEventListener('backbutton', function (e) {
 
         const browserHistoryData = [
             {
+                title: '무카페인 허브티 추천',
+                domain: '검색',
+                time: '오전 12:11',
+                iconType: 'search'
+            },
+            {
+                title: '저자극 과일 샐러드 조합',
+                domain: '검색',
+                time: '오전 12:09',
+                iconType: 'search'
+            },
+            {
+                title: '장시간 촬영 시 피로 회복 팁',
+                domain: '검색',
+                time: '오전 12:02',
+                iconType: 'search'
+            },
+            {
                 title: '롯폰기 유명 찻집 및 디저트',
                 domain: 'Roppongi-dessert.co.jp',
                 time: '5월 24일',
@@ -1793,6 +1811,33 @@ document.addEventListener('backbutton', function (e) {
         ];
 
         const chatData = [
+             {
+                id: 'midorima',
+                name: '미도리마',
+                initial: '미',
+                time: '오전 12:29',
+                unread: true,
+                preview: '네가 책 한 권 없을 린 없으니 걱정하진...',
+                messages: [
+                    { sender: 'them', text: '그런 인사를 다하지 않는 녀석 따위 아무래도 좋다는 것이야.', time: '오후 1:45', date: '5월 19일', isUnreadMarker: false },
+                    { sender: 'them', text: '아카시 네가 굳이 힘을 빼겠다면 말리지는 않겠다만.', time: '오후 1:46', isUnreadMarker: false },
+                    { sender: 'them', text: '오하아사 운세에 따르면 오늘 사수자리와 처녀자리의 궁합이 최악이라고 했으니 조심하는 게 좋을 거라는 거다.', time: '오후 1:48', isUnreadMarker: false },
+                    { sender: 'me', text: '너다운 충고네. 하지만 팀원에게 부활동에 나오라고 요구하는 건 운세의 문제가 아니라 주장으로써의 책임이야.', time: '오후 1:50', isUnreadMarker: false },
+                    { sender: 'them', text: '흥, 인사를 다하고 천명을 기다릴 뿐이다. 키세의 상태도 썩 좋아 보이지 않더군.', time: '오후 1:53', isUnreadMarker: false },
+                    { sender: 'me', text: '키세의 상태라면... 모델 일에 집중하겠다고 했던 걸 말하는 건가.', time: '오후 1:58', isUnreadMarker: false },
+                    { sender: 'them', text: '그것도 그렇지만 아오미네를 대하는 태도에 미묘하게 날이 서 있다는 걸 지적하고 있는 거다. 무슨 심경의 변화가 있었는지는 모르겠지만 부주장인 나도 눈치채고 있는 걸 주장인 네가 모른다고 하지는 않겠지.', time: '오후 2:01', isUnreadMarker: false },
+                    { sender: 'me', text: '...알겠어, 참고하지.', time: '오후 2:02', isUnreadMarker: false },
+                    { sender: 'them', text: '그럼 이만. 오늘 사수자리의 운세도 하위권이니 럭키 아이템을 잊지 말라는 거야. 오늘 사수자리의 럭키 아이템은 하드커버 인문학 서적이다.', time: '오후 2:05', isUnreadMarker: false },
+                    { sender: 'them', text: '아카시, 전화 좀 제대로 받으라는 거다. 키세 전화는 놓치지 않으면서 내 전화는 도무지 받지를 않는군. 양심이 있으면 메일이라도 남기라는 것이야.', time: '오전 1:37', date: '5월 20일', isUnreadMarker: false },
+                    { sender: 'me', text: '미도리마, 내일 부일지 작성 후에 장기 대국을 부탁해도 될까.', time: '오전 12:50', date: '5월 21일', isUnreadMarker: false },
+                    { sender: 'me', text: '생각을 정리하고 싶어서.', time: '오전 12:51', isUnreadMarker: false },
+                    { sender: 'them', text: '왜 매번 나를 붙잡고 이러는 거냐.', time: '오전 12:56', isUnreadMarker: false },
+                    { sender: 'them', text: '뭐 너와의 대국은 나쁘지 않지만.', time: '오전 12:58', isUnreadMarker: false },
+                    { sender: 'them', text: '장기말은 장기부에서 빌려가겠다는 것이다.', time: '오전 1:01', isUnreadMarker: false },
+                    { sender: 'them', text: '아카시, 내일 사수자리의 럭키 아이템은 하드커버 인문학 서적이라는 것이야.', time: '오전 12:28', date: '5월 28일', isUnreadMarker: true },
+                    { sender: 'them', text: '네가 책 한 권 없을 린 없으니 걱정하진 않는다만.', time: '오전 12:29', isUnreadMarker: false },
+                ]
+            },
             {
                 id: 'murasakibara',
                 name: '무라사키바라',
@@ -1978,31 +2023,6 @@ document.addEventListener('backbutton', function (e) {
                 ]
             },
             {
-                id: 'midorima',
-                name: '미도리마',
-                initial: '미',
-                time: '5월 21일',
-                unread: false,
-                preview: '장기말은 장기부에서 빌려가겠다는 것이...',
-                messages: [
-                    { sender: 'them', text: '그런 인사를 다하지 않는 녀석 따위 아무래도 좋다는 것이야.', time: '오후 1:45', date: '5월 19일', isUnreadMarker: false },
-                    { sender: 'them', text: '아카시 네가 굳이 힘을 빼겠다면 말리지는 않겠다만.', time: '오후 1:46', isUnreadMarker: false },
-                    { sender: 'them', text: '오하아사 운세에 따르면 오늘 사수자리와 처녀자리의 궁합이 최악이라고 했으니 조심하는 게 좋을 거라는 거다.', time: '오후 1:48', isUnreadMarker: false },
-                    { sender: 'me', text: '너다운 충고네. 하지만 팀원에게 부활동에 나오라고 요구하는 건 운세의 문제가 아니라 주장으로써의 책임이야.', time: '오후 1:50', isUnreadMarker: false },
-                    { sender: 'them', text: '흥, 인사를 다하고 천명을 기다릴 뿐이다. 키세의 상태도 썩 좋아 보이지 않더군.', time: '오후 1:53', isUnreadMarker: false },
-                    { sender: 'me', text: '키세의 상태라면... 모델 일에 집중하겠다고 했던 걸 말하는 건가.', time: '오후 1:58', isUnreadMarker: false },
-                    { sender: 'them', text: '그것도 그렇지만 아오미네를 대하는 태도에 미묘하게 날이 서 있다는 걸 지적하고 있는 거다. 무슨 심경의 변화가 있었는지는 모르겠지만 부주장인 나도 눈치채고 있는 걸 주장인 네가 모른다고 하지는 않겠지.', time: '오후 2:01', isUnreadMarker: false },
-                    { sender: 'me', text: '...알겠어, 참고하지.', time: '오후 2:02', isUnreadMarker: false },
-                    { sender: 'them', text: '그럼 이만. 오늘 사수자리의 운세도 하위권이니 럭키 아이템을 잊지 말라는 거야. 오늘 사수자리의 럭키 아이템은 하드커버 인문학 서적이다.', time: '오후 2:05', isUnreadMarker: false },
-                    { sender: 'them', text: '아카시, 전화 좀 제대로 받으라는 거다. 키세 전화는 놓치지 않으면서 내 전화는 도무지 받지를 않는군. 양심이 있으면 메일이라도 남기라는 것이야.', time: '오전 1:37', date: '5월 20일', isUnreadMarker: false },
-                    { sender: 'me', text: '미도리마, 내일 부일지 작성 후에 장기 대국을 부탁해도 될까.', time: '오전 12:50', date: '5월 21일', isUnreadMarker: false },
-                    { sender: 'me', text: '생각을 정리하고 싶어서.', time: '오전 12:51', isUnreadMarker: false },
-                    { sender: 'them', text: '왜 매번 나를 붙잡고 이러는 거냐.', time: '오전 12:56', isUnreadMarker: false },
-                    { sender: 'them', text: '뭐 너와의 대국은 나쁘지 않지만.', time: '오전 12:58', isUnreadMarker: false },
-                    { sender: 'them', text: '장기말은 장기부에서 빌려가겠다는 것이다.', time: '오전 1:01', isUnreadMarker: false }
-                ]
-            },
-            {
                 id: 'kawanisi',
                 name: '카와니시 양',
                 initial: '카',
@@ -2034,6 +2054,22 @@ document.addEventListener('backbutton', function (e) {
         ];
 
         const notesData = [
+            {
+                id: 'note-18',
+                title: '주말 일정 및 주의사항',
+                preview: '- 오전 9시: 경영학 수업',
+                time: '5월 27일',
+                fullTimestamp: '5월 27일 오후 7:20',
+                body: '- 오전 9시: 경영학 수업\n- 오후 2시: 바이올린 레슨 (바흐 무반주 소나타 점검)\n- 오후 5시: 아버지와의 저녁 식사 및 학업·훈련 현황 보고\n* 흐트러진 모습은 용납되지 않는다. 완벽하게 준비할 것.'
+            },
+            {
+                id: 'note-19',
+                title: '아케이드 거리 기념품 보관',
+                preview: '- 고양이 귀 머리띠 서랍 깊은 곳에 보관',
+                time: '5월 26일',
+                fullTimestamp: '5월 26일 오후 10:53',
+                body: '- 고양이 귀 머리띠 서랍 깊은 곳에 보관\n- 사진과 스트랩도 마찬가지. 특히 사진은 책 사이에 끼워 서랍 가장 밑에 보관할 것\n 절대 아버지에게 보이는 일이 없도록 해야 한다.'
+            },
             {
                 id: 'note-20',
                 title: '키세의 누나들 선물용 다과',
